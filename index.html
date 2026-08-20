@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Generous, joyful catering for gatherings worth celebrating." />
-  <title>Gloria's Platter | Catering</title>
+  <title>Glo's Sweet Shop</title>
   <link rel="icon" type="image/png" href="images/favicon.png" />
   <link rel="apple-touch-icon" href="images/favicon.png" />
   <style>
@@ -142,24 +142,65 @@
 
     .hero {
       display: grid;
-      grid-template-columns: 1fr 0.55fr 0.95fr;
+      grid-template-columns: 1fr 1.08fr;
       min-height: 590px;
-      background: var(--forest);
+      background: radial-gradient(circle at 85% 50%, #2e4f44 0%, var(--forest) 75%);
       color: #fff;
       overflow: hidden;
+      align-items: center;
     }
 
-    .hero-portrait {
+    .hero-media-wrap {
+      padding: 40px clamp(20px, 4vw, 55px) 40px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       position: relative;
-      overflow: hidden;
     }
 
-    .hero-portrait img {
+    .hero-card {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 48px rgba(15, 33, 27, 0.45), 0 0 0 1px rgba(229, 184, 91, 0.25);
+      background: var(--forest);
+      transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.4s ease;
+      max-width: 540px;
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
+    }
+
+    .hero-card:hover {
+      transform: translateY(-6px) scale(1.01);
+      box-shadow: 0 28px 60px rgba(15, 33, 27, 0.6), 0 0 0 1.5px rgba(229, 184, 91, 0.45);
+    }
+
+    .hero-img {
+      width: 100%;
+      height: auto;
       display: block;
+      object-fit: contain;
+      transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .hero-card:hover .hero-img {
+      transform: scale(1.03);
+    }
+
+    .hero-card-tag {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      background: rgba(24, 52, 45, 0.9);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: var(--gold);
+      border: 1px solid rgba(229, 184, 91, 0.35);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 6px 14px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
     }
 
     .hero-copy {
@@ -211,7 +252,7 @@
         linear-gradient(90deg,
           rgba(38, 66, 57, 0.13),
           rgba(38, 66, 57, 0.04)),
-        url("images/Main_dishes_SriLankanSpread.jpg") center/cover;
+        url("images/4sweets.jpg") center/cover;
     }
 
     .how {
@@ -402,7 +443,7 @@
       font-weight: 700;
       font-size: 0.7rem;
       margin-right: 2px;
-      text-transform: uppercase;
+      text-transform: none;
     }
 
     .price-table {
@@ -481,18 +522,6 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 22px;
-    }
-
-    @media (max-width: 1024px) {
-      .bundle-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 640px) {
-      .bundle-grid {
-        grid-template-columns: 1fr;
-      }
     }
 
     .bundle-card {
@@ -693,18 +722,6 @@
       text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
     }
 
-    @media (max-width: 900px) {
-      .gallery {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 500px) {
-      .gallery {
-        grid-template-columns: 1fr;
-      }
-    }
-
     .order {
       background: var(--forest);
       color: #fff;
@@ -793,142 +810,239 @@
       gap: 25px;
     }
 
-    @media (max-width: 760px) {
-      /* Nav: hide links, keep order button */
-      nav a:not(.button) {
-        display: none;
+    /* ==========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================== */
+
+    /* TABLET LANDSCAPE & MEDIUM SCREENS (<= 1024px) */
+    @media (max-width: 1024px) {
+      .wrap {
+        width: min(1000px, calc(100% - 40px));
       }
 
-      /* Hero: stack vertically, hide portrait on small screens */
+      .hero {
+        grid-template-columns: 1fr 1fr;
+        min-height: 520px;
+      }
+
+      .hero-copy {
+        padding: 56px 30px;
+      }
+
+      h1 {
+        font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+      }
+
+      .hero-media-wrap {
+        padding: 30px 24px 30px 0;
+      }
+
+      .hero-card {
+        max-width: 480px;
+      }
+
+      .how {
+        gap: 25px;
+      }
+
+      .steps {
+        gap: 14px;
+      }
+
+      .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      .menu-card:last-child {
+        grid-column: span 2;
+      }
+
+      .bundle-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+
+      .order-policies {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .order-policy {
+        padding: 14px;
+        font-size: 0.8rem;
+      }
+    }
+
+    /* TABLET PORTRAIT (<= 820px) */
+    @media (max-width: 820px) {
+      header {
+        padding: 16px 0;
+      }
+
+      nav {
+        gap: 16px;
+        font-size: 0.84rem;
+      }
+
+      .brand-text {
+        font-size: 1.35rem;
+      }
+
+      .logo-wrapper {
+        width: 60px;
+        height: 60px;
+      }
+
       .hero {
         grid-template-columns: 1fr;
         min-height: unset;
       }
 
-      .hero-portrait {
-        display: none;
-      }
-
       .hero-copy {
-        padding: 52px 24px 44px;
-      }
-
-      h1 {
-        font-size: clamp(2.2rem, 8vw, 3.2rem);
-        margin: 12px 0 18px;
-      }
-
-      .hero p {
-        font-size: 0.95rem;
-        max-width: 100%;
-      }
-
-      .hero-actions {
-        flex-direction: column;
-        gap: 10px;
-      }
-
-      .hero-actions .button {
-        width: 100%;
-        justify-content: center;
+        padding: 50px 24px 20px;
+        align-items: center;
         text-align: center;
       }
 
-      .hero-image {
-        min-height: 260px;
+      h1 {
+        font-size: clamp(2.2rem, 6vw, 3.2rem);
+        max-width: 100%;
+        margin: 12px 0 16px;
       }
 
-      /* How-to steps */
+      .hero p {
+        max-width: 520px;
+        margin: 0 auto 24px;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .hero-media-wrap {
+        padding: 10px 24px 50px;
+      }
+
+      .hero-card {
+        max-width: 480px;
+        margin: 0 auto;
+      }
+
       .how {
         grid-template-columns: 1fr;
         gap: 20px;
       }
 
-      /* Grids go single column */
-      .steps,
-      .menu-grid,
-      .bundle-grid,
+      .menu-grid {
+        grid-template-columns: 1fr;
+        max-width: 580px;
+        margin: 0 auto;
+      }
+
+      .menu-card:last-child {
+        grid-column: auto;
+      }
+
       .order-policies {
         grid-template-columns: 1fr;
+        max-width: 520px;
+        margin: 0 auto 28px;
       }
 
-      /* Feature section */
-      .feature {
-        grid-template-columns: 1fr;
-      }
-
-      /* Section spacing */
       section {
-        padding: 52px 0;
+        padding: 64px 0;
+      }
+    }
+
+    /* MOBILE PHONES (<= 640px) */
+    @media (max-width: 640px) {
+      .wrap {
+        width: calc(100% - 32px);
       }
 
-      /* Section headings */
-      .section-top {
-        display: block;
-      }
-
-      .section-top p {
-        margin-top: 14px;
-      }
-
-      h2 {
-        font-size: clamp(1.8rem, 6vw, 2.4rem);
-      }
-
-      /* Menu cards */
-      .menu-card {
-        padding: 22px 18px;
-      }
-
-      /* Bundle / meal packet cards */
-      .bundle-card {
-        padding: 24px 18px;
-      }
-
-      .bundle-grid {
-        gap: 16px;
-      }
-
-      /* Logo sizing on mobile */
-      .logo-wrapper {
-        width: 52px;
-        height: 52px;
+      nav a:not(.button) {
+        display: none;
       }
 
       .brand-text {
         font-size: 1.1rem;
       }
 
-      /* Drinks card */
-      .drinks-card-wrap article {
+      .brand-text span {
+        font-size: 0.55rem;
+      }
+
+      .logo-wrapper {
+        width: 48px;
+        height: 48px;
+      }
+
+      .hero-copy {
+        padding: 42px 18px 16px;
+      }
+
+      h1 {
+        font-size: clamp(1.9rem, 7.5vw, 2.6rem);
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-actions .button {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+      }
+
+      .hero-media-wrap {
+        padding: 10px 16px 42px;
+      }
+
+      .steps {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .section-top {
+        display: block;
+      }
+
+      .section-top p {
+        margin-top: 12px;
+      }
+
+      h2 {
+        font-size: clamp(1.75rem, 6vw, 2.2rem);
+      }
+
+      .menu-card,
+      .bundle-card {
         padding: 22px 18px;
       }
 
-      /* Gallery */
+      .bundle-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
       .gallery {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr;
       }
 
-      .gallery img,
-      .gallery img:first-child {
-        height: 200px;
+      .gallery-item {
+        height: 240px;
       }
 
-      .gallery img:first-child {
-        grid-column: span 2;
-      }
-
-      .gallery img:last-child {
-        margin-top: 0;
-      }
-
-      /* Order section */
       .order {
-        padding: 60px 20px;
-      }
-
-      .order-policies {
-        gap: 10px;
+        padding: 55px 18px;
       }
 
       .order-actions {
@@ -938,17 +1052,14 @@
 
       .order-actions .button {
         width: 100%;
-        justify-content: center;
         text-align: center;
+        justify-content: center;
       }
 
-      /* Footer */
       footer {
-        display: block;
-      }
-
-      footer p {
-        margin: 8px 0;
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
       }
     }
   </style>
@@ -960,15 +1071,15 @@
     <header>
       <a class="brand" href="#top">
         <div class="logo-wrapper">
-          <img src="images/logo.png" alt="Gloria's Platter Catering Logo" class="logo">
+          <img src="images/logo.png" alt="Glo's Sweet ShopLogo" class="logo">
         </div>
         <div class="brand-text">
-          Gloria's Platter Catering
-          <span>Fresh Homemade Food.</span>
+          Glo's Sweet Shop
+          <span>Baked sweet. Sealed fresh. Joy in every bite.</span>
         </div>
       </a>
       <nav>
-        <a href="#entrees">Menu</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a class="button"
+        <a href="#menu">Menu</a><a href="#bundles">Gift Boxes</a><a href="#gallery">Gallery</a><a class="button"
           href="#order">Start an order</a>
       </nav>
     </header>
@@ -976,536 +1087,334 @@
   <main id="top">
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow">One Table. Many Nations. </span>
-        <h1>Good food makes the platter.</h1>
+        <span class="eyebrow">Homemade Flavor-packed Treats.</span>
+        <h1>Your local sweets dealer.</h1>
         <p>
-          I started my YouTube channel, Gloria's Platter, to share my deep passion for cooking with the world, which quickly sparked endless requests to cater for viewers. After years of declining, my family finally rallied together to help me launch Gloria's Platter Catering and bring those digital dishes to life.
+          Share the sweetness or keep it all for yourself! Discover your new favorite homemade treat at Glo's Sweet Shop today!
         </p>
         <div class="hero-actions">
           <a class="button" href="#menu">Explore the menu</a><a class="button button--light" href="#order">Order on
             WhatsApp</a>
         </div>
       </div>
-      <div class="hero-portrait">
-        <img src="images/portrait.jpg" alt="Gloria, founder of Gloria's Platter Catering">
+      <div class="hero-media-wrap">
+        <div class="hero-card">
+          <img src="images/4sweets.jpg" alt="Spread of handcrafted Sri Lankan sweets, cakes, and treats from Glo's Sweet Shop" class="hero-img">
+        </div>
       </div>
-      <div class="hero-image" role="img" aria-label="A catered spread of colorful dishes"></div>
     </section>
     <div class="wrap how">
-      <strong>Ordering is easy, personal, and always delicious.</strong>
+      <strong>Ordering is easy, personal, and freshly made to order.</strong>
       <div class="steps">
         <div class="step">
           <b><svg class="step-icon" aria-hidden="true" viewBox="0 0 24 24">
               <path d="M3 2v7a4 4 0 0 0 8 0V2M7 2v20M18 2v8M18 14v8M18 10a3 3 0 0 0 3-3V2h-3" />
-            </svg></b><span>Pick your menu items or package.</span>
+            </svg></b><span>Pick your favorite sweets, cakes, or gift boxes.</span>
         </div>
         <div class="step">
           <b><svg class="step-icon" aria-hidden="true" viewBox="0 0 24 24">
               <path
                 d="M21 11.5a8.4 8.4 0 0 1-9 8.5 9.6 9.6 0 0 1-4-.9L3 21l1.7-4A8.6 8.6 0 0 1 3 12.5a8.5 8.5 0 0 1 9-8.5 8.5 8.5 0 0 1 9 7.5Z" />
-            </svg></b><span>Message us with your date and guest count at least 5 days in
+            </svg></b><span>Message us with your selections and preferred date at least 7 days in
             advance.</span>
         </div>
         <div class="step">
           <b><svg class="step-icon" aria-hidden="true" viewBox="0 0 24 24">
               <rect x="3" y="5" width="18" height="14" rx="2" />
               <path d="M3 10h18M7 15h3" />
-            </svg></b><span>We confirm availability, then full payment secures your
+            </svg></b><span>We confirm availability &amp; total, then payment secures your
             order.</span>
         </div>
       </div>
     </div>
-    <section class="wrap entrees" id="entrees">
-      <div class="section-top">
-        <div>
-          <span class="eyebrow">Sri Lankan &amp; South Indian</span>
-          <h2>Main Entrées &amp; Curries</h2>
-        </div>
-        <p>Generous rice, roti, hoppers, slow-simmered curries, and devilled dishes for your gathering.</p>
-        <p style="margin-top: 8px; font-weight: 500; color: var(--forest);">🌿 Vegetarian options available.</p>
-      </div>
-      <div class="menu-grid">
-        <article class="menu-card menu-card--list">
-          <h3>🥖 Bases</h3>
-          <p class="serving-size">
-            Small: serves 1–2 · Medium: 3–4 · Large: 5–6
-          </p>
-          <ul class="dish-list">
-            <li><span>Coconut Roti</span><strong><small>S</small>$10 · <small>M</small>$15 ·
-                <small>L</small>$20</strong></li>
-            <li>
-              <span>String Hoppers</span><strong><small>S</small>$15 · <small>M</small>$25 ·
-                <small>L</small>$30</strong>
-            </li>
-            <li><span>Pittu</span><strong><small>S</small>$10 · <small>M</small>$16 · <small>L</small>$21</strong></li>
-            <li><span>Ravadosa</span><strong><small>S</small>$10 · <small>M</small>$15 · <small>L</small>$20</strong>
-            </li>
-            <li><span>Fried Rice</span><strong><small>S</small>$12 · <small>M</small>$18 · <small>L</small>$22</strong>
-            </li>
-            <li><span>Noodles</span><strong><small>S</small>$12 · <small>M</small>$18 · <small>L</small>$22</strong>
-            </li>
-            <li>
-              <span>Coconut Milk Rice</span><strong><small>S</small>$8 · <small>M</small>$14 ·
-                <small>L</small>$21</strong>
-            </li>
-            <li><span>Chicken Paratta Koththu</span><strong><small>S</small>$16 · <small>M</small>$22 ·
-                <small>L</small>$28</strong></li>
-            <li><span>Beef Paratta Koththu</span><strong><small>S</small>$17 · <small>M</small>$23 ·
-                <small>L</small>$30</strong></li>
-            <li><span>Seafood Paratta Koththu</span><strong><small>S</small>$17 · <small>M</small>$23 ·
-                <small>L</small>$30</strong></li>
-          </ul>
-        </article>
-        <article class="menu-card menu-card--list">
-          <h3>🥘 Slow-Simmered Curries</h3>
-          <p class="serving-size">
-            Small: serves 1–2 · Medium: 3–4 · Large: 5–6
-          </p>
-          <ul class="dish-list">
-            <li>
-              <span>Chicken curry</span><strong><small>S</small>$10 · <small>M</small>$16 · <small>L</small>$21</strong>
-            </li>
-            <li><span>Beef curry</span><strong><small>S</small>$12 · <small>M</small>$18 · <small>L</small>$24</strong>
-            </li>
-            <li><span>Lamb curry</span><strong><small>S</small>$15 · <small>M</small>$22 · <small>L</small>$27</strong>
-            </li>
-            <li><span>Goat curry</span><strong><small>S</small>$15 · <small>M</small>$22 · <small>L</small>$27</strong>
-            </li>
-            <li>
-              <span>Porkbelly curry</span><strong><small>S</small>$15 · <small>M</small>$22 ·
-                <small>L</small>$27</strong>
-            </li>
-            <li><span>Fish curry</span><strong><small>S</small>$10 · <small>M</small>$16 · <small>L</small>$21</strong>
-            </li>
-            <li><span>Egg curry</span><strong><small>S</small>$10 · <small>M</small>$16 · <small>L</small>$21</strong>
-            </li>
-            <li><span>Shrimp curry</span><strong><small>S</small>$12 · <small>M</small>$18 ·
-                <small>L</small>$24</strong></li>
-            <li>
-              <span>Squid / cuttlefish curry</span><strong><small>S</small>$12 · <small>M</small>$18 ·
-                <small>L</small>$24</strong>
-            </li>
-            <li>
-              <span>Vegetarian Sambar 🌿</span><strong><small>S</small>$8 · <small>M</small>$14 ·
-                <small>L</small>$19</strong>
-            </li>
-            <li>
-              <span>Fish Ambulthiyal</span><strong><small>S</small>$10 · <small>M</small>$16 ·
-                <small>L</small>$22</strong>
-            </li>
-          </ul>
-        </article>
-        <article class="menu-card menu-card--list">
-          <h3>🌶️ Devilled Dishes</h3>
-          <p class="serving-size">
-            Small: serves 1–2 · Medium: 3–4 · Large: 5–6
-          </p>
-          <ul class="dish-list">
-            <li>
-              <span>Devilled chicken</span><strong><small>S</small>$11 · <small>M</small>$17 ·
-                <small>L</small>$22</strong>
-            </li>
-            <li>
-              <span>Devilled beef</span><strong><small>S</small>$13 · <small>M</small>$19 · <small>L</small>$25</strong>
-            </li>
-            <li>
-              <span>Devilled lamb</span><strong><small>S</small>$16 · <small>M</small>$23 · <small>L</small>$28</strong>
-            </li>
-            <li>
-              <span>Devilled porkbelly</span><strong><small>S</small>$16 · <small>M</small>$23 ·
-                <small>L</small>$28</strong>
-            </li>
-            <li>
-              <span>Devilled shrimp</span><strong><small>S</small>$13 · <small>M</small>$19 ·
-                <small>L</small>$25</strong>
-            </li>
-            <li>
-              <span>Devilled Fish</span><strong><small>S</small>$13 · <small>M</small>$19 ·
-                <small>L</small>$25</strong>
-            </li>
-            <li>
-              <span>Devilled sausages</span><strong><small>S</small>$13 · <small>M</small>$19 ·
-                <small>L</small>$25</strong>
-            </li>
-            <li>
-              <span>Devilled Chinese sausages</span><strong><small>S</small>$14 · <small>M</small>$20 ·
-                <small>L</small>$26</strong>
-            </li>
-            <li>
-              <span>Cashew, Onion, Potato baduma 🥜</span><strong><small>S</small>$15 · <small>M</small>$23 ·
-                <small>L</small>$30</strong>
-            </li>
-          </ul>
-        </article>
-      </div>
-    </section>
     <section class="wrap" id="menu">
       <div class="section-top">
         <div>
-          <span class="eyebrow">Sides, Drinks &amp; Accompaniments</span>
-          <h2>Sides, Short Eats, Sweets &amp; Drinks</h2>
+          <span class="eyebrow">Handcrafted &amp; Made to Order</span>
+          <h2>Celebration Cakes, Sweets &amp; Cookies</h2>
         </div>
         <p>
-          Complement your meal with freshly stir-fried veggies, authentic sambals, handmade short eats, traditional
-          Sri Lankan desserts, and tropical refreshers.
+          Sweet delicacies made from cherished family recipes with premium ingredients. Perfect for gifts, tea-time, celebrations, and your home pantry.
         </p>
       </div>
       <div class="menu-grid">
+        <!-- Card 1: Signature Cakes & Treats -->
         <article class="menu-card menu-card--list">
-          <h3>🥗 Sides &amp; Sambals</h3>
+          <h3>🍰 Signature Cakes & Holiday Treats</h3>
           <p class="serving-size">
-            Available in ½ cup, 1 cup, or 1½ cup portions
+            Available in 100g, 200g, or 500g portions
           </p>
           <ul class="dish-list">
             <li>
-              <span>Stir-fried potatoes 🌿</span><strong><small>½c</small>$6 · <small>1c</small>$11 ·
-                <small>1.5c</small>$16</strong>
+              <span>Sri Lankan Love Cake</span><strong><small>100g</small>$25 · <small>200g</small>$50 · <small>500g</small>$110</strong>
             </li>
             <li>
-              <span>Stir-fried green beans 🌿</span><strong><small>½c</small>$6 · <small>1c</small>$11 ·
-                <small>1.5c</small>$16</strong>
+              <span>Fruit & Nut Cake</span><strong><small>100g</small>$30 · <small>200g</small>$55 · <small>500g</small>$130</strong>
             </li>
             <li>
-              <span>Stir-fried kangkung 🌿</span><strong><small>½c</small>$6 · <small>1c</small>$11 ·
-                <small>1.5c</small>$16</strong>
-            </li>
-            <li><span>Dahl curry 🌿</span><strong><small>½c</small>$5 · <small>1c</small>$10 ·
-                <small>1.5c</small>$15</strong></li>
-            <li>
-              <span>White potato curry 🌿</span><strong><small>½c</small>$6 · <small>1c</small>$11 ·
-                <small>1.5c</small>$16</strong>
+              <span>Date Cake</span><strong><small>100g</small>$12 · <small>200g</small>$20 · <small>500g</small>$40</strong>
             </li>
             <li>
-              <span>Coconut sambal</span><strong><small>½c</small>$5 · <small>1c</small>$10 ·
-                <small>1.5c</small>$15</strong>
+              <span>Pineapple Upside-Down Cake</span><strong><small>100g</small>$13 · <small>200g</small>$21 · <small>500g</small>$41</strong>
             </li>
             <li>
-              <span>Mint sambal</span><strong><small>½c</small>$6 · <small>1c</small>$11 ·
-                <small>1.5c</small>$16</strong>
-            </li>
-            <li><span>Onion sambal</span><strong><small>½c</small>$5 · <small>1c</small>$10 ·
-                <small>1.5c</small>$15</strong></li>
-            <li>
-              <span>Pineapple sambal</span><strong><small>½c</small>$5 · <small>1c</small>$10 ·
-                <small>1.5c</small>$15</strong>
+              <span>Banana Nut Bread</span><strong><small>100g</small>$12 · <small>200g</small>$20 · <small>500g</small>$40</strong>
             </li>
             <li>
-              <span>Vegetable Soup 🌿</span><strong><small>½c</small>$9 · <small>1c</small>$15 ·
-                <small>1.5c</small>$20</strong>
+              <span>Coconut Cake</span><strong><small>100g</small>$12 · <small>200g</small>$20 · <small>500g</small>$40</strong>
             </li>
             <li>
-              <span>Chicken Soup</span><strong><small>½c</small>$12 · <small>1c</small>$18 ·
-                <small>1.5c</small>$23</strong>
+              <span>Brownies</span><strong><small>100g</small>$12 · <small>200g</small>$20 · <small>500g</small>$40</strong>
             </li>
             <li>
-              <span>Beef Soup</span><strong><small>½c</small>$12 · <small>1c</small>$18·
-                <small>1.5c</small>$23</strong>
+              <span>Granola Bars</span><strong><small>100g</small>$12 · <small>200g</small>$20 · <small>500g</small>$40</strong>
+            </li>
+          </ul>
+        </article>
 
-            </li>
-          </ul>
-        </article>
+        <!-- Card 2: Traditional Sweets & Toffees -->
         <article class="menu-card menu-card--list">
-          <h3>🥟 Short Eats | Snacks </h3>
+          <h3>🍬 Hard Candy & Brittles</h3>
           <p class="serving-size">
-            15-piece minimum · Add in increments of 5
+            Available in 20pc, 30pc, or 40pc portions
           </p>
           <ul class="dish-list">
             <li>
-              <span>Fish cutlets</span><strong><small>15</small>$16 · <small>+5</small>$5</strong>
+              <span>Milk Toffee</span><strong><small>20pc</small>$14 · <small>30pc</small>$21 · <small>40pc</small>$27</strong>
             </li>
             <li>
-              <span>Vegetable cutlets 🌿</span><strong><small>15</small>$15 · <small>+5</small>$4</strong>
+              <span>Coconut Toffee</span><strong><small>20pc</small>$15 · <small>30pc</small>$22 · <small>40pc</small>$28</strong>
             </li>
             <li>
-              <span>Patties</span><strong><small>15</small>$16 · <small>+5</small>$5</strong>
+              <span>Potato Toffee</span><strong><small>20pc</small>$16 · <small>30pc</small>$23 · <small>40pc</small>$29</strong>
             </li>
             <li>
-              <span>Chicken cutlets</span><strong><small>15</small>$16 · <small>+5</small>$5</strong>
+              <span>Pineapple Toffee</span><strong><small>20pc</small>$16 · <small>30pc</small>$23 · <small>40pc</small>$29</strong>
             </li>
-            <li><span>Egg rolls</span><strong><small>15</small>$20 · <small>+5</small>$7</strong></li>
             <li>
-              <span>Vegetable rolls</span><strong><small>15</small>$15 · <small>+5</small>$4</strong>
+              <span>Chocolate Milk Toffee</span><strong><small>20pc</small>$16 · <small>30pc</small>$23 · <small>40pc</small>$29</strong>
             </li>
-            <li><span>Fish rolls</span><strong><small>15</small>$21 · <small>+5</small>$7</strong></li>
-            <li><span>Beef rolls</span><strong><small>15</small>$23 · <small>+5</small>$8</strong></li>
-            <li><span>Dahl Wadei / Vada 🌿</span><strong><small>15</small>$16 · <small>+5</small>$5</strong></li>
-            <li><span>Shrimp Wadei / Vada</span><strong><small>15</small>$17 · <small>+5</small>$6</strong></li>
-            <li><span>Vegetable Stuffed Banana Peppers 🌿</span><strong><small>15</small>$20 · <small>+5</small>$8</strong>
-            </li>
-            <li><span>Fish Stuffed Banana Peppers</span><strong><small>15</small>$23 · <small>+5</small>$9</strong></li>
           </ul>
         </article>
+
+        <!-- Card 3: Fresh Baked Cookies -->
         <article class="menu-card menu-card--list">
-          <h3>🍰 Sweets &amp; Cakes</h3>
+          <h3>🍪 Fresh Baked Cookies</h3>
           <p class="serving-size">
-            Available in ½ lb, 1 lb, or 2 lb portions
+            Available in 1doz., 2doz., or 3doz. portions
           </p>
           <ul class="dish-list">
-            <li><span>Watalappan</span><strong><small>½lb</small>$20 · <small>1lb</small>$30 ·
-                <small>2lb</small>$40</strong></li>
-            <li><span>Marshmallow Pudding</span><strong><small>½lb</small>$20 · <small>1lb</small>$30 ·
-                <small>2lb</small>$40</strong></li>
-            <li><span>Caramel Pudding</span><strong><small>½lb</small>$20 · <small>1lb</small>$30 ·
-                <small>2lb</small>$40</strong></li>
-            <li><span>Milk toffee</span><strong><small>½lb</small>$20 · <small>1lb</small>$31 ·
-                <small>2lb</small>$42</strong></li>
             <li>
-              <span>Coconut toffee</span><strong><small>½lb</small>$21 · <small>1lb</small>$31 ·
-                <small>2lb</small>$42</strong>
+              <span>Chocolate Chip Cookies</span><strong><small>1doz</small>$10 · <small>2doz</small>$19 · <small>3doz</small>$28</strong>
             </li>
             <li>
-              <span>Potato toffee</span><strong><small>½lb</small>$20 · <small>1lb</small>$31 ·
-                <small>2lb</small>$42</strong>
+              <span>Sugar Cookies</span><strong><small>1doz</small>$8 · <small>2doz</small>$15 · <small>3doz</small>$23</strong>
             </li>
             <li>
-              <span>Pineapple toffee</span><strong><small>½lb</small>$20 · <small>1lb</small>$31 ·
-                <small>2lb</small>$42</strong>
+              <span>Coconut Cookies</span><strong><small>1doz</small>$10 · <small>2doz</small>$19 · <small>3doz</small>$28</strong>
             </li>
             <li>
-              <span>Fruit &amp; nut cake</span><strong><small>½lb</small>$25 · <small>1lb</small>$32 ·
-                <small>2lb</small>$42</strong>
+              <span>Oatmeal Raisin / Chocolate Chip Cookies</span><strong><small>1doz</small>$10 · <small>2doz</small>$19 · <small>3doz</small>$28</strong>
             </li>
-            <li><span>Date cake</span><strong><small>½lb</small>$10 · <small>1lb</small>$16 ·
-                <small>2lb</small>$25</strong></li>
-            <li><span>Love cake</span><strong><small>½lb</small>$20 · <small>1lb</small>$30 ·
-                <small>2lb</small>$40</strong></li>
-            <li><span>Sri Lankan Pancakes</span><strong><small>½lb</small>$9 · <small>1lb</small>$15 ·
-                <small>2lb</small>$21</strong></li>
-            <li><span>Tropical Fruit Salad</span><strong><small>½lb</small>$10 · <small>1lb</small>$18 ·
-                <small>2lb</small>$24</strong></li>
+            <li>
+              <span>Chocolate Cookies</span><strong><small>1doz</small>$10 · <small>2doz</small>$19 · <small>3doz</small>$28</strong>
+            </li>
+            <li>
+              <span>Pineapple Cookies</span><strong><small>1doz</small>$11 · <small>2doz</small>$20 · <small>3doz</small>$29</strong>
+            </li>
+            <li>
+              <span>Snickerdoodle Cookies</span><strong><small>1doz</small>$8 · <small>2doz</small>$15 · <small>3doz</small>$23</strong>
+            </li>
+            <li>
+              <span>Peanut Butter Cookies</span><strong><small>1doz</small>$10 · <small>2doz</small>$19 · <small>3doz</small>$28</strong>
+            </li>
           </ul>
         </article>
       </div>
-      <div class="drinks-card-wrap" style="margin-top: 22px;">
-        <article class="menu-card menu-card--list">
-          <h3>🍹 Drinks &amp; Refreshers</h3>
-          <p class="serving-size">
-            Traditional Sri Lankan &amp; tropical beverages (Available by the Glass, Pitcher, or Gallon)
-            <br>
-            <span style="color: var(--forest); font-weight: 500;">🥛 Contains Dairy / Milk-based</span>
-          </p>
-          <ul class="dish-list"
-            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 24px;">
-            <li><span>Falooda 🥛</span><strong><small>Glass</small>$6 · <small>Pitcher</small>$18 ·
-                <small>Gal</small>$32</strong></li>
-            <li><span>Sri Lankan Iced Coffee 🥛</span><strong><small>Glass</small>$6 · <small>Pitcher</small>$18 ·
-                <small>Gal</small>$32</strong></li>
-            <li><span>Mango Lassi 🥛</span><strong><small>Glass</small>$6 · <small>Pitcher</small>$18 ·
-                <small>Gal</small>$32</strong></li>
-          </ul>
-        </article>
-      </div>
-      <!-- <div class="menu-cta"> -->
-        <!-- <div>
-          <h3>Planning a custom celebration or large event?</h3>
-          <p>
-            Tell us your date, guest count, and preferred menu selections. Gloria will work with you to curate a
-            personalized spread for your guests.
-          </p>
-        </div>
-        <a class="button button--light" href="#order">Start your custom order →</a>
-      </div> -->
     </section>
-    <section class="wrap packages-section" id="packages">
+
+    <section class="wrap packages-section" id="bundles">
       <div class="section-top">
         <div>
-          <span class="eyebrow">Fresh Individual Meal Boxes</span>
-          <h2>Individual Meal Packets</h2>
+          <span class="eyebrow">Curated Sets &amp; Gift Packaging</span>
+          <h2>Treat Boxes &amp; Samplers</h2>
         </div>
         <p>
-          Convenient, complete meal sets packed fresh ($19 each, minimum order 3 meals).
+          Thoughtfully assembled gift boxes perfect for sharing, celebrations, or enjoying mouth watery treats.
         </p>
       </div>
       <div class="bundle-grid">
-        <!-- Meal 1: Rice & Curry Packet -->
+        <!-- Box 1: Sweet Tooth Sampler 1 -->
         <article class="bundle-card">
-          <span class="bundle-badge">🍱 Individual Meal Box</span>
-          <h3>Rice &amp; Curry Packet</h3>
+          <span class="bundle-badge">🍬 Glo's Favorite</span>
+          <h3>Sweet Tooth Sampler 1</h3>
           <div class="bundle-price">
-            <span class="price-amount">$19</span> <small>/ packet</small>
-            <span class="min-order">Min. order: 3 packets</span>
+            <span class="price-amount">$130</span> <small>/ 40 packs</small>
           </div>
-          <p class="bundle-desc">A complete traditional Sri Lankan rice &amp; curry meal packed fresh in generous boxes.
-          </p>
+          <p class="bundle-desc">An irresistible assortment of Gloria's most loved handmade sweets. <br> Each pack contains one of the following: </p>
           <ul class="bundle-items">
-            <li>🍚 Steamed White Rice</li>
-            <li>🍛 Dhal Curry &amp; Sautéed Potatoes</li>
-            <li>🫛 Stir-Fried Green Beans</li>
-            <li>🧅 Onion Sambal</li>
-            <li>🥭 Mango or Pineapple Curry</li>
-            <li>🥚 Choice of Boiled Egg or Extra Veg Side</li>
+            <li>Milk Toffee</li>
+            <li>Coconut Toffee</li>
+            <li>Potato Toffee</li>
+            <li>Pineapple Toffee</li>
+            <li>Slice of Fruit &amp; Nut Cake</li>
+            <li>Paper Bag Packaging</li>
           </ul>
-          <div class="bundle-addon">
-            <strong>Protein Upgrade Option:</strong>
-            <span>+$3 for Fish Curry or Devilled Chicken</span>
-          </div>
           <a class="button"
-            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20Rice%20%26%20Curry%20Packets."
-            target="_blank" rel="noreferrer">Order Rice &amp; Curry Packets</a>
+            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20the%20Sweet%20Tooth%20Sampler%201."
+            target="_blank" rel="noreferrer">Order Sweet Tooth Box</a>
         </article>
 
-        <!-- Meal 2: Coconut Milk Rice Meal -->
+        <!-- Box 2: Sweet Tooth Sampler 2 -->
+        <article class="bundle-card">
+          <span class="bundle-badge">🍬 Best Seller</span>
+          <h3>Sweet Tooth Sampler 2</h3>
+          <div class="bundle-price">
+            <span class="price-amount">$150</span> <small>/ 40 boxes</small>
+          </div>
+          <p class="bundle-desc">An irresistible assortment of Gloria's most loved handmade sweets. Free wrapping if custom boxes are provided. <br> Each box contains one of the following: </p>
+          <ul class="bundle-items">
+            <li>Milk Toffee</li>
+            <li>Coconut Toffee</li>
+            <li>Potato Toffee</li>
+            <li>Pineapple Toffee</li>
+            <li>Slice of Fruit &amp; Nut Cake</li>
+            <li>White Box Packaging</li>
+          </ul>
+          <a class="button"
+            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20the%20Sweet%20Tooth%20Sampler%202."
+            target="_blank" rel="noreferrer">Order Sweet Tooth Box</a>
+        </article>
+
+        <!-- Box 3: Sweet Tooth Sampler 3 -->
+        <article class="bundle-card">
+          <span class="bundle-badge">🍬 The Elegant Collection</span>
+          <h3>Sweet Tooth Sampler 3</h3>
+          <div class="bundle-price">
+            <span class="price-amount">$185</span> <small>/ 40 boxes</small>
+          </div>
+          <p class="bundle-desc">An irresistible assortment of Gloria's most loved handmade sweets. Free wrapping if custom boxes are provided. <br> Each box contains one of the following: </p>
+          <ul class="bundle-items">
+            <li>Milk Toffee</li>
+            <li>Coconut Toffee</li>
+            <li>Potato Toffee</li>
+            <li>Pineapple Toffee</li>
+            <li>Slice of Fruit &amp; Nut Cake</li>
+            <li>Gift Box Packaging</li>
+          </ul>
+          <a class="button"
+            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20the%20Sweet%20Tooth%20Sampler%203."
+            target="_blank" rel="noreferrer">Order Sweet Tooth Box</a>
+        </article>
+
+        <!-- Box 4: Cookie Sampler 1 -->
         <article class="bundle-card bundle-card--featured">
-          <span class="bundle-badge">🥥 Meal Set</span>
-          <h3>Coconut Milk Rice Meal</h3>
+          <span class="bundle-badge">🥉 Bronze Gift Set</span>
+          <h3>Cookie Sampler 1</h3>
           <div class="bundle-price">
-            <span class="price-amount">$19</span> <small>/ meal</small>
-            <span class="min-order">Min. order: 3 meals</span>
+            <span class="price-amount">$115</span> <small>/ 40 packs</small>
           </div>
-          <p class="bundle-desc">Traditional Kiribath paired with savory sambal and/or protein upgrade option.</p>
+          <p class="bundle-desc">Be the cookie monster you've always dreamed of being. <br> Each pack contains one of the following:</p>
           <ul class="bundle-items">
-            <li>🍚 3 pieces Coconut Milk Rice</li>
-            <li>🧅 Flavorful Onion Sambal</li>
+            <li>Chocolate Chip Cookie</li>
+            <li>Sugar Cookie</li>
+            <li>Oatmeal Cookie</li>
+            <li>Pineapple Cookie</li>
+            <li>Chocolate Cookie</li>
+            <li>Paper Bag Packaging</li>
           </ul>
-          <div class="bundle-addon">
-            <strong>Protein Upgrade Option:</strong>
-            <span>+$3 for Fish Curry or Devilled Chicken</span>
-          </div>
-          <a class="button button--light"
-            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20Coconut%20Milk%20Rice%20Meals."
-            target="_blank" rel="noreferrer">Order Coconut Milk Rice Meal</a>
+          <a class="button"
+            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20Cookie%20Sampler%201."
+            target="_blank" rel="noreferrer">Order Cookie Sampler</a>
         </article>
 
-        <!-- Meal 3: Coconut Roti Meal -->
-        <article class="bundle-card">
-          <span class="bundle-badge">🫓 Meal Set</span>
-          <h3>Coconut Roti Meal</h3>
+        <!-- Box 5: Cookie Sampler 2 -->
+        <article class="bundle-card bundle-card--featured">
+          <span class="bundle-badge">🥈 Silver Gift Set</span>
+          <h3>Cookie Sampler 2</h3>
           <div class="bundle-price">
-            <span class="price-amount">$19</span> <small>/ meal</small>
-            <span class="min-order">Min. order: 3 meals</span>
+            <span class="price-amount">$135</span> <small>/ 40 boxes</small>
           </div>
-          <p class="bundle-desc">Warm, handmade coconut rotis served with authentic sambal and/or protein upgrade option.</p>
+          <p class="bundle-desc">Be the cookie monster you've always dreamed of being. Free wrapping if custom boxes are provided. <br> Each box contains one of the following:</p>
           <ul class="bundle-items">
-            <li>🫓 4 small Coconut Rotis</li>
-            <li>🧅 Flavorful Onion Sambal</li>
+            <li>Chocolate Chip Cookie</li>
+            <li>Sugar Cookie</li>
+            <li>Oatmeal Cookie</li>
+            <li>Pineapple Cookie</li>
+            <li>Chocolate Cookie</li>
+            <li>White Box Packaging</li>
           </ul>
-          <div class="bundle-addon">
-            <strong>Protein Upgrade Option:</strong>
-            <span>+$3 for Fish Curry or Devilled Chicken</span>
-          </div>
-          <a class="button button--light"
-            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20Coconut%20Roti%20Meals."
-            target="_blank" rel="noreferrer">Order Roti Meal</a>
+          <a class="button"
+            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20Cookie%20Sampler%202."
+            target="_blank" rel="noreferrer">Order Cookie Sampler</a>
         </article>
 
-        <!-- Meal 4: Noodles Meal (Feeds 2) -->
-        <article class="bundle-card">
-          <span class="bundle-badge">🍜 Feeds 2 People</span>
-          <h3>Vegetable Noodles Meal 🌿</h3>
+        <!-- Box 6: Cookie Sampler 3 -->
+        <article class="bundle-card bundle-card--featured">
+          <span class="bundle-badge">🥇 Gold Gift Set</span>
+          <h3>Cookie Sampler 3</h3>
           <div class="bundle-price">
-            <span class="price-amount">$19</span> <small>/ meal set</small>
-            <span class="min-order">Min. order: 3 meals</span>
+            <span class="price-amount">$165</span> <small>/ 40 boxes</small>
           </div>
-          <p class="bundle-desc">Generous double-portion stir-fried vegetable noodles served with spicy pepper sambal.
-          </p>
+          <p class="bundle-desc">Be the cookie monster you've always dreamed of being. Free wrapping if custom boxes are provided. <br> Each box contains one of the following:</p>
           <ul class="bundle-items">
-            <li>🍜 1 Large Portion (Feeds 2 People) Veggie Noodles</li>
-            <li>🌶️ Black Pepper Onion Sambal</li>
+            <li>Chocolate Chip Cookie</li>
+            <li>Sugar Cookie</li>
+            <li>Oatmeal Cookie</li>
+            <li>Pineapple Cookie</li>
+            <li>Chocolate Cookie</li>
+            <li>Gift Box Packaging</li>
           </ul>
-          <div class="bundle-addon">
-            <strong>Meat/Seafood Add-on Option:</strong>
-            <span>+$3 for Beef/Chicken/Seafood</span>
-          </div>
-          <div class="bundle-addon">
-            <strong>Protein Upgrade Option:</strong>
-            <span>+$3 for Fish Curry or Devilled Chicken</span>
-          </div>
-          <a class="button button--light"
-            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20Noodles%20Meals."
-            target="_blank" rel="noreferrer">Order Noodles Meal</a>
-        </article>
-
-        <!-- Meal 5: String Hopper Meal -->
-        <article class="bundle-card">
-          <span class="bundle-badge">🕸️ Meal Set</span>
-          <h3>String Hopper Meal</h3>
-          <div class="bundle-price">
-            <span class="price-amount">$19</span> <small>/ meal</small>
-            <span class="min-order">Min. order: 3 meals</span>
-          </div>
-          <p class="bundle-desc">Delicate steamed string hoppers with aromatic coconut gravy and sweet-spicy sambal.</p>
-          <ul class="bundle-items">
-            <li>🕸️ 20 Steamed String Hoppers</li>
-            <li>🥥 Kiri Hodi (Coconut Milk Gravy)</li>
-            <li>🧅 Seeni Sambal (Sweet &amp; Spicy Onion)</li>
-          </ul>
-          <div class="bundle-addon">
-            <strong>Protein Upgrade Option:</strong>
-            <span>+$3 for Fish Curry or Devilled Chicken</span>
-          </div>
-          <a class="button button--light"
-            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20String%20Hopper%20Meals."
-            target="_blank" rel="noreferrer">Order String Hopper Meal</a>
-        </article>
-
-        <!-- Meal 6: Dosa / Thosai Meal -->
-        <article class="bundle-card">
-          <span class="bundle-badge">🥞 Meal Set</span>
-          <h3>Dosa / Thosai Meal</h3>
-          <div class="bundle-price">
-            <span class="price-amount">$19</span> <small>/ meal</small>
-            <span class="min-order">Min. order: 3 meals</span>
-          </div>
-          <p class="bundle-desc">Golden, crispy dosas served with warm sambar, potato masala, and fresh mint sambal.</p>
-          <ul class="bundle-items">
-            <li>🥞 1 Stuffed Dosa &amp; 2 Plain Dosas</li>
-            <li>🥔 Potato Masala</li>
-            <li>🍲 Flavorful Sambar</li>
-            <li>🌿 Fresh Mint Sambal</li>
-          </ul>
-          
-          <a class="button button--light"
-            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20Dosa%20%2F%20Thosai%20Meals."
-            target="_blank" rel="noreferrer">Order Dosa Meal</a>
+          <a class="button"
+            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20Cookie%20Sampler%203."
+            target="_blank" rel="noreferrer">Order Cookie Sampler</a>
         </article>
       </div>
     </section>
+
     <section class="wrap" id="gallery">
       <div class="section-top">
         <div>
           <span class="eyebrow">Made with love</span>
-          <h2>Plates worth passing around.</h2>
+          <h2>Handcrafted with passion.</h2>
         </div>
         <p>
-          Fresh ingredients, generous portions, and a little color at every
-          table.
+          Rich aromatics and memorable flavors in every bite.
         </p>
       </div>
       <div class="gallery">
         <div class="gallery-item">
-          <img src="images/Main_dishes_SriLankanSpread.jpg" alt="Traditional Sri Lankan Feast Spread" />
-          <div class="gallery-caption">Sri Lankan Celebration Spread</div>
+          <img src="images/LoveCake.JPG" alt="Love Cake" />
+          <div class="gallery-caption">Love Cake</div>
         </div>
         <div class="gallery-item">
-          <img src="images/Sl_Entrees.jpg" alt="Authentic Sri Lankan Main Entrées" />
-          <div class="gallery-caption">Main Entrées &amp; Rice Dishes</div>
+          <img src="images/Fruit&NutCake.JPG" alt="Fruit & Nut Cake" />
+          <div class="gallery-caption">Fruit &amp; Nut Cake</div>
         </div>
         <div class="gallery-item">
-          <img src="images/Sides.jpg" alt="Handmade Sambals &amp; Veggie Sides" />
-          <div class="gallery-caption">Fresh Sambals &amp; Veggie Sides</div>
+          <img src="images/Rulang_Toffee.JPG" alt="Rulang Toffee" />
+          <div class="gallery-caption">Rulang Toffee</div>
         </div>
         <div class="gallery-item">
-          <img src="images/FishBuns.jpg" alt="Handmade Short Eats, Cutlets &amp; Rolls" />
-          <div class="gallery-caption">Handmade Short Eats &amp; Rolls</div>
+          <img src="images/CoconutToffee.jpg" alt="Coconut Toffee" />
+          <div class="gallery-caption">Coconut Toffee</div>
         </div>
       </div>
     </section>
+
     <section class="order" id="order">
       <span class="eyebrow">Ready when you are</span>
-      <h2>Let's make something delicious for your next gathering.</h2>
+      <h2>Let's prepare something special for your sweet tooth.</h2>
       <p>
-        Send the date, guest count, and what you're craving. Gloria will
-        confirm availability and the final total personally. A minimum of five
-        days' notice is required. Full payment is required to place a
-        confirmed order.
+        Tell us which sweets, cakes, or gift boxes you'd like. Gloria prepares fresh batches to order with a minimum of 7 days' notice. Full payment is required to place a confirmed order.
       </p>
       <div class="order-policies">
         <div class="order-policy">
           <strong><svg class="policy-icon" aria-hidden="true" viewBox="0 0 24 24">
               <path
                 d="M3 6h11v10H3zM14 10h4l3 3v3h-7zM7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM18 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" />
-            </svg>Delivery</strong>
-          $5 delivery within 2 miles of ZIP code 90680. Orders outside this
+            </svg>Delivery &amp; Pickup</strong>
+          $5 delivery within 3 miles of ZIP code 90680. Orders outside this
           radius are pickup only.
         </div>
         <div class="order-policy">
@@ -1525,7 +1434,7 @@
       </div>
       <div class="order-actions">
         <a class="button button--light"
-          href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20ask%20about%20catering."
+          href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20some%20sweets%20and%20treats."
           target="_blank" rel="noreferrer">Start an order on WhatsApp</a><a class="button button--venmo"
           href="https://venmo.com/u/GLORIAS-VENMO-HANDLE" target="_blank" rel="noreferrer">Pay with Venmo</a>
         <a class="button button--zelle" href="https://www.zellepay.com/" target="_blank" rel="noreferrer">Pay with
@@ -1534,9 +1443,9 @@
     </section>
   </main>
   <footer class="wrap">
-    <p>© 2026 Gloria's Platter</p>
+    <p>© 2026 Glo's Sweet Shop</p>
     <p>
-      Made for gatherings worth celebrating · 5 days' notice and full payment
+      Handmade for celebrations and tea-time gatherings · 7 days' notice and full payment
       required after order confirmation
     </p>
   </footer>
