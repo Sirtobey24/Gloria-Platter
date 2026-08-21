@@ -18,6 +18,19 @@ python3 -m http.server 8000
 Open [http://localhost:8000](http://localhost:8000) and refresh after edits.
 Stop the server with <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
+## Generate the PDF menu
+
+Run this from the project root whenever `menu.html` changes:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+  --headless --disable-gpu \
+  --print-to-pdf="Glos_Sweet_Shop_Menu.pdf" \
+  file:///Users/sean/Documents/Gloria-Platter/menu.html
+```
+
+The output file `Glos_Sweet_Shop_Menu.pdf` is git-ignored (generated artifact).
+
 ## Publish with GitHub Pages
 
 1. Push the `main` branch to GitHub.

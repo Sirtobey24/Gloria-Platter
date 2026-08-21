@@ -12,6 +12,7 @@ dist/
 # Personal working notes
 IMPLEMENTATION_PLAN.md
 
-# Generated PDFs
+# Generated files (menu source of truth will move to menu.json)
+menu.html
 *.pdf
 
