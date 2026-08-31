@@ -25,7 +25,7 @@ Run this from the project root whenever `menu.html` changes:
 ```bash
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
   --headless --disable-gpu \
-  --print-to-pdf="Glos_Sweet_Shop_Menu.pdf" \
+  --print-to-pdf="Glo's Sweet Shop Menu.pdf" \
   file:///Users/sean/Documents/Gloria-Platter/menu.html
 ```
 
