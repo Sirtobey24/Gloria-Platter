@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Glo's Sweet Shop - Full Menu &amp; Samplers</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap");
+
+      @page {
+        size: letter portrait;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      :root {
+        --ink: #162c25;
+        --forest: #203b32;
+        --forest-dark: #13241f;
+        --cream: #fcf9f2;
+        --paper: #ffffff;
+        --orange: #d96e43;
+        --orange-dark: #b64c23;
+        --gold: #dfb050;
+        --gold-light: #fef8eb;
+        --gold-border: #ebd5a3;
+        --line: #e6dcce;
+        --line-subtle: #eee5d8;
+        --muted: #5e6d67;
+        --muted-dark: #374640;
+      }
+
+      html,
+      body {
+        width: 8.5in;
+        height: 11in;
+        max-height: 11in;
+        overflow: hidden;
+        background: var(--cream);
+        color: var(--ink);
+        font-family:
+          "DM Sans",
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          sans-serif;
+        font-size: 10px;
+        line-height: 1.35;
+      }
+
+      .page {
+        width: 8.5in;
+        height: 11in;
+        max-height: 11in;
+        padding: 0.32in 0.36in 0.28in 0.36in;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 10px;
+        position: relative;
+        background: var(--cream);
+      }
+
+      /* Outer decorative framing */
+      .page-border {
+        position: absolute;
+        top: 0.12in;
+        left: 0.12in;
+        right: 0.12in;
+        bottom: 0.12in;
+        border: 1.5px solid var(--forest);
+        border-radius: 12px;
+        pointer-events: none;
+        opacity: 0.28;
+      }
+
+      .page-border-inner {
+        position: absolute;
+        top: 0.16in;
+        left: 0.16in;
+        right: 0.16in;
+        bottom: 0.16in;
+        border: 0.75px dashed var(--gold);
+        border-radius: 9px;
+        pointer-events: none;
+        opacity: 0.55;
+      }
+
+      /* Header */
+      header {
+        text-align: center;
+        margin-bottom: 8px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .brand-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 13px;
+      }
+
+      .logo-container {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .logo-container img {
+        width: 155%;
+        height: auto;
+        object-fit: cover;
+      }
+
+      .brand-title {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--forest);
+        line-height: 1;
+        letter-spacing: -0.01em;
+      }
+
+      .brand-tagline {
+        font-size: 8px;
+        font-weight: 700;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--orange);
+        margin-top: 4px;
+      }
+
+      .sub-banner {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 4px;
+      }
+
+      .sub-banner .divider-line {
+        height: 1px;
+        width: 70px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold),
+          transparent
+        );
+      }
+
+      .sub-banner span {
+        font-size: 8.5px;
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--forest);
+      }
+
+      /* Section Labels */
+      .section-label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 5px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .section-label h3 {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--forest);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        white-space: nowrap;
+      }
+
+      .section-label .bar {
+        flex: 1;
+        height: 1px;
+        background: var(--line);
+      }
+
+      /* Upper Grid: 3 Columns for A La Carte items */
+      .alacarte-grid {
+        display: grid;
+        grid-template-columns: 1.08fr 0.88fr 1.04fr;
+        gap: 8px;
+        position: relative;
+        z-index: 2;
+        margin-bottom: 8px;
+      }
+
+      .menu-card {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 8px 8px;
+        box-shadow: 0 2px 6px rgba(32, 59, 50, 0.03);
+        display: flex;
+        flex-direction: column;
+      }
+
+      .menu-card-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1.2px solid var(--line);
+        padding-bottom: 4px;
+        margin-bottom: 4px;
+      }
+
+      .card-title {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 11.5px;
+        font-weight: 700;
+        color: var(--forest);
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        white-space: nowrap;
+      }
+
+      .portion-pill {
+        font-size: 6.8px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        color: var(--orange-dark);
+        background: #fef2ec;
+        padding: 1px 4px;
+        border-radius: 10px;
+        border: 1px solid #fbdccd;
+        text-transform: none;
+        white-space: nowrap;
+      }
+
+      /* Dish rows */
+      .dish-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        justify-content: space-between;
+      }
+
+      .dish-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 3px 0;
+        border-bottom: 1px dashed var(--line-subtle);
+      }
+
+      .dish-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+      }
+
+      .dish-name {
+        font-weight: 600;
+        font-size: 8.8px;
+        color: var(--ink);
+        white-space: nowrap;
+        padding-right: 3px;
+      }
+
+      .dish-prices {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        white-space: nowrap;
+      }
+
+      .price-badge {
+        background: var(--gold-light);
+        border: 1px solid var(--gold-border);
+        border-radius: 3px;
+        padding: 1px 2.8px;
+        font-size: 7.5px;
+        font-weight: 700;
+        color: var(--forest);
+        display: inline-flex;
+        align-items: center;
+        gap: 1px;
+      }
+
+      .price-badge small {
+        color: var(--orange-dark);
+        font-size: 6.3px;
+        font-weight: 700;
+        text-transform: none;
+      }
+
+      /* Column 2 Extra Highlight Note */
+      .toffee-note {
+        margin-top: 4px;
+        background: #faf6ee;
+        border: 1px dashed #e3d3be;
+        border-radius: 5px;
+        padding: 4px 6px;
+        font-size: 7.2px;
+        color: var(--muted-dark);
+        text-align: center;
+        line-height: 1.25;
+      }
+
+      .toffee-note b {
+        color: var(--orange);
+        text-transform: uppercase;
+        font-size: 7.2px;
+      }
+
+      /* Lower Section: 2 Columns for Curated Samplers */
+      .samplers-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .sampler-category-card {
+        background: var(--paper);
+        border: 1.2px solid #dfd3c3;
+        border-radius: 8px;
+        padding: 8px 10px;
+        box-shadow: 0 2px 6px rgba(32, 59, 50, 0.04);
+        display: flex;
+        flex-direction: column;
+      }
+
+      .sampler-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1.2px solid var(--line);
+        padding-bottom: 3px;
+        margin-bottom: 4px;
+      }
+
+      .sampler-category-title {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--forest);
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+
+      .sampler-category-badge {
+        font-size: 7px;
+        font-weight: 700;
+        color: #8c4e16;
+        background: #fdf5e2;
+        padding: 1px 5px;
+        border-radius: 8px;
+        border: 1px solid #eed6a3;
+        text-transform: uppercase;
+      }
+
+      .sampler-includes {
+        font-size: 7.6px;
+        color: var(--muted-dark);
+        background: #f9f5ed;
+        border-radius: 4px;
+        padding: 3px 6px;
+        margin-bottom: 5px;
+        line-height: 1.25;
+        border: 1px dashed #e5dacb;
+      }
+
+      .sampler-includes b {
+        color: var(--forest);
+      }
+
+      .sampler-tiers {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+      }
+
+      .tier-box {
+        background: #faf8f3;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        padding: 5px 6px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .tier-box--gold {
+        border-color: #e5c378;
+        background: #fffdf7;
+      }
+
+      .tier-tag {
+        font-size: 6.8px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        color: var(--orange-dark);
+        margin-bottom: 1px;
+      }
+
+      .tier-name {
+        font-weight: 700;
+        font-size: 8.8px;
+        color: var(--forest);
+        line-height: 1.1;
+        margin-bottom: 2px;
+      }
+
+      .tier-price {
+        font-size: 11.5px;
+        font-weight: 700;
+        font-family: "Playfair Display", Georgia, serif;
+        color: var(--orange);
+        margin-bottom: 1px;
+      }
+
+      .tier-price small {
+        font-size: 7px;
+        font-family: "DM Sans", sans-serif;
+        color: var(--muted);
+        font-weight: 600;
+      }
+
+      .tier-packaging {
+        font-size: 6.8px;
+        color: var(--muted-dark);
+        line-height: 1.2;
+        border-top: 1px dashed #ebd8c8;
+        padding-top: 2px;
+        margin-top: 2px;
+      }
+
+      /* Bottom Policy & Ordering Banner */
+      .order-footer {
+        background: linear-gradient(135deg, var(--forest), var(--forest-dark));
+        color: #ffffff;
+        border-radius: 8px;
+        padding: 8px 14px;
+        margin-top: 7px;
+        position: relative;
+        z-index: 2;
+        display: grid;
+        grid-template-columns: 1.1fr 1.9fr;
+        gap: 12px;
+        align-items: center;
+        box-shadow: 0 3px 10px rgba(19, 36, 31, 0.15);
+      }
+
+      .footer-col-left h4 {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 11.5px;
+        color: var(--gold);
+        margin-bottom: 1px;
+      }
+
+      .footer-col-left p {
+        font-size: 7.8px;
+        color: #d6e1d9;
+        line-height: 1.25;
+      }
+
+      .footer-col-right {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px 10px;
+        font-size: 7.8px;
+        color: #e4ece7;
+        border-left: 1px solid rgba(223, 176, 80, 0.25);
+        padding-left: 12px;
+      }
+
+      .policy-item {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+
+      .policy-item b {
+        color: var(--gold);
+      }
+
+      .bottom-copyright {
+        text-align: center;
+        font-size: 7.2px;
+        color: var(--muted);
+        margin-top: 3px;
+        position: relative;
+        z-index: 2;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+      <div class="page-border"></div>
+      <div class="page-border-inner"></div>
+
+      <!-- Header -->
+      <header>
+        <div class="brand-wrap">
+          <div class="logo-container">
+            <img src="images/NewLogo.png" alt="Glo's Sweet Shop Logo" />
+          </div>
+          <div>
+            <h1 class="brand-title">Glo's Sweet Shop by Ms. Gloria</h1>
+            <div class="brand-tagline">
+              Baked Sweet · Sealed Fresh · Joy in Every Bite
+            </div>
+          </div>
+        </div>
+        <div class="sub-banner">
+          <span class="divider-line"></span>
+          <span>Handcrafted Delicacies & Gift Samplers Menu</span>
+          <span class="divider-line"></span>
+        </div>
+      </header>
+
+      <!-- SECTION 1: A LA CARTE MENU ITEMS (3 COLUMNS) -->
+      <div class="section-label">
+        <h3>Handcrafted Sweets, Cakes &amp; Cookies</h3>
+        <div class="bar"></div>
+      </div>
+
+      <main class="alacarte-grid">
+        <!-- Column 1: Signature Cakes & Treats -->
+        <section class="menu-card">
+          <div class="menu-card-head">
+            <h4 class="card-title">🍰 Signature Cakes</h4>
+            <span class="portion-pill">200g · 500g</span>
+          </div>
+          <ul class="dish-list">
+            <li class="dish-item">
+              <span class="dish-name">Sri Lankan Love Cake</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>200g</small>$50</span
+                ><span class="price-badge"><small>500g</small>$110</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Fruit & Nut Cake</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>200g</small>$55</span
+                ><span class="price-badge"><small>500g</small>$130</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Date Cake</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>200g</small>$30</span
+                ><span class="price-badge"><small>500g</small>$60</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Pineapple Upside-Down Cake</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>200g</small>$30</span
+                ><span class="price-badge"><small>500g</small>$60</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Banana Nut Bread</span>
+              <div class="dish-prices">
+                <span 
+                ><span class="price-badge"><small>200g</small>$25</span
+                ><span class="price-badge"><small>500g</small>$55</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Coconut Cake</span>
+              <div class="dish-prices">
+                <span
+                ><span class="price-badge"><small>200g</small>$25</span
+                ><span class="price-badge"><small>500g</small>$55</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Brownies</span>
+              <div class="dish-prices">
+                <span 
+                ><span class="price-badge"><small>200g</small>$25</span
+                ><span class="price-badge"><small>500g</small>$55</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Column 2: Hard Candy & Brittles -->
+        <section class="menu-card">
+          <div class="menu-card-head">
+            <h4 class="card-title">🍬 Fudge & Confectionery</h4>
+            <span class="portion-pill">20pc · 30pc · 40pc</span>
+          </div>
+          <ul class="dish-list">
+            <li class="dish-item">
+              <span class="dish-name">Milk Toffee Fudge</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>20pc</small>$17</span
+                ><span class="price-badge"><small>30pc</small>$21</span
+                ><span class="price-badge"><small>40pc</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Coconut Fudge</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>20pc</small>$17</span
+                ><span class="price-badge"><small>30pc</small>$25</span
+                ><span class="price-badge"><small>40pc</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Potato Fudge</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>20pc</small>$17</span
+                ><span class="price-badge"><small>30pc</small>$25</span
+                ><span class="price-badge"><small>40pc</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Pineapple Fudge</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>20pc</small>$17</span
+                ><span class="price-badge"><small>30pc</small>$25</span
+                ><span class="price-badge"><small>40pc</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Coffee Toffee</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>20pc</small>$17</span
+                ><span class="price-badge"><small>30pc</small>$25</span
+                ><span class="price-badge"><small>40pc</small>$35</span>
+              </div>
+            </li>
+          </ul>
+          <div class="toffee-note">
+            <b>Authentic Family Recipes</b><br />Hand-pulled &amp; crafted in
+            small batches
+          </div>
+        </section>
+
+        <!-- Column 3: Fresh Baked Cookies -->
+        <section class="menu-card">
+          <div class="menu-card-head">
+            <h4 class="card-title">🍪 Baked Cookies</h4>
+            <span class="portion-pill">1 doz · 2 doz · 3 doz</span>
+          </div>
+          <ul class="dish-list">
+            <li class="dish-item">
+              <span class="dish-name">Chocolate Chip</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>1dz</small>$10</span
+                ><span class="price-badge"><small>2dz</small>$19</span
+                ><span class="price-badge"><small>3dz</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Sugar Cookies</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>1dz</small>$12</span
+                ><span class="price-badge"><small>2dz</small>$15</span
+                ><span class="price-badge"><small>3dz</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Coconut Cookies</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>1dz</small>$12</span
+                ><span class="price-badge"><small>2dz</small>$23</span
+                ><span class="price-badge"><small>3dz</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Oatmeal Raisin / Choc</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>1dz</small>$12</span
+                ><span class="price-badge"><small>2dz</small>$23</span
+                ><span class="price-badge"><small>3dz</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Macademia Cookies</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>1dz</small>$12</span
+                ><span class="price-badge"><small>2dz</small>$23</span
+                ><span class="price-badge"><small>3dz</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Pineapple Cookies</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>1dz</small>$12</span
+                ><span class="price-badge"><small>2dz</small>$23</span
+                ><span class="price-badge"><small>3dz</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Snickerdoodle</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>1dz</small>$8</span
+                ><span class="price-badge"><small>2dz</small>$23</span
+                ><span class="price-badge"><small>3dz</small>$35</span>
+              </div>
+            </li>
+            <li class="dish-item">
+              <span class="dish-name">Peanut Butter</span>
+              <div class="dish-prices">
+                <span class="price-badge"><small>1dz</small>$10</span
+                ><span class="price-badge"><small>2dz</small>$23</span
+                ><span class="price-badge"><small>3dz</small>$35</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <!-- SECTION 2: CURATED SAMPLER BOXES (ALL 6 PACKAGES) -->
+      <div class="section-label">
+        <h3>Curated Gift &amp; Event Sampler Boxes</h3>
+        <div class="bar"></div>
+      </div>
+
+      <section class="samplers-container">
+        <!-- Sweet Tooth Sampler Collection -->
+        <article class="sampler-category-card">
+          <div class="sampler-header">
+            <h4 class="sampler-category-title">🍬 Sweet Tooth Sampler Sets</h4>
+            <span class="sampler-category-badge">40 Packs / Boxes</span>
+          </div>
+          <div class="sampler-includes">
+            <b>Each pack/box contains:</b> Milk Toffee, Coconut Toffee, Potato
+            Toffee, Pineapple Toffee, and Coffee Toffee.
+          </div>
+          <div class="sampler-tiers">
+            <div class="tier-box">
+              <div class="tier-tag">Glo's Favorite</div>
+              <div class="tier-name">Sampler 1</div>
+              <div class="tier-price">$140 <small>/ 40 pk</small></div>
+              <div class="tier-packaging">Paper Bag Packaging</div>
+            </div>
+            <div class="tier-box">
+              <div class="tier-tag">Best Seller</div>
+              <div class="tier-name">Sampler 2</div>
+              <div class="tier-price">$165 <small>/ 40 bx</small></div>
+              <div class="tier-packaging">White Box Packaging</div>
+            </div>
+            <div class="tier-box tier-box--gold">
+              <div class="tier-tag">Elegant Set</div>
+              <div class="tier-name">Sampler 3</div>
+              <div class="tier-price">$199 <small>/ 40 bx</small></div>
+              <div class="tier-packaging">Gift Box Packaging</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cookie Sampler Collection -->
+        <article class="sampler-category-card">
+          <div class="sampler-header">
+            <h4 class="sampler-category-title">
+              🍪 Cookie Monster Sampler Sets
+            </h4>
+            <span class="sampler-category-badge">40 Packs / Boxes</span>
+          </div>
+          <div class="sampler-includes">
+            <b>Each pack/box contains:</b> Chocolate Chip Cookie, Sugar Cookie,
+            Oatmeal Cookie, Pineapple Cookie, and Chocolate Cookie.
+          </div>
+          <div class="sampler-tiers">
+            <div class="tier-box">
+              <div class="tier-tag">Bronze Set</div>
+              <div class="tier-name">Sampler 1</div>
+              <div class="tier-price">$140 <small>/ 40 pk</small></div>
+              <div class="tier-packaging">Paper Bag Packaging</div>
+            </div>
+            <div class="tier-box">
+              <div class="tier-tag">Silver Set</div>
+              <div class="tier-name">Sampler 2</div>
+              <div class="tier-price">$165 <small>/ 40 bx</small></div>
+              <div class="tier-packaging">White Box Packaging</div>
+            </div>
+            <div class="tier-box tier-box--gold">
+              <div class="tier-tag">Gold Set</div>
+              <div class="tier-name">Sampler 3</div>
+              <div class="tier-price">$180 <small>/ 40 bx</small></div>
+              <div class="tier-packaging">Gift Box Packaging</div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Bottom Order Policies Banner -->
+      <footer class="order-footer">
+        <div class="footer-col-left">
+          <h4>Freshness &amp; Quality Guarantee</h4>
+          <p>
+            All items prepared fresh to order with cherished family recipes
+            &amp; premium ingredients. Sealed for freshness.
+          </p>
+        </div>
+        <div class="footer-col-right">
+          <div class="policy-item">
+            ⏱️ <span><b>7 Days Notice:</b> Fresh made to order</span>
+          </div>
+          <div class="policy-item">
+            💬 <span><b>Place order:</b> WhatsApp: (949) 393-2610</span>
+          </div>
+          <div class="policy-item">
+            💳 <span><b>Payment:</b> Zelle: glow949393@gmail.com</span>
+          </div>
+          <div class="policy-item">
+            📦 <span><b>Pickup:</b> Available for all orders</span>
+          </div>
+        </div>
+      </footer>
+
+      <div class="bottom-copyright">
+        © 2026 Glo's Sweet Shop · Prices locked upon order confirmation ·
+        Handcrafted with Love &amp; Joy
+      </div>
+    </div>
+  </body>
+</html>
