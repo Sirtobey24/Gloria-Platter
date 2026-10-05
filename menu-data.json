@@ -1,0 +1,250 @@
+{
+  "categories": [
+    {
+      "id": "cakes",
+      "emoji": "🍰",
+      "name": "Signature Cakes",
+      "servingSize": "200g · 500g",
+      "items": [
+        {
+          "name": "Sri Lankan Love Cake",
+          "portions": [
+            { "size": "200g", "price": 50 },
+            { "size": "500g", "price": 110 }
+          ]
+        },
+        {
+          "name": "Fruit & Nut Cake",
+          "portions": [
+            { "size": "200g", "price": 55 },
+            { "size": "500g", "price": 130 }
+          ]
+        },
+        {
+          "name": "Date Cake",
+          "portions": [
+            { "size": "200g", "price": 30 },
+            { "size": "500g", "price": 60 }
+          ]
+        },
+        {
+          "name": "Pineapple Upside-Down Cake",
+          "portions": [
+            { "size": "200g", "price": 30 },
+            { "size": "500g", "price": 60 }
+          ]
+        },
+        {
+          "name": "Banana Nut Bread",
+          "portions": [
+            { "size": "200g", "price": 25 },
+            { "size": "500g", "price": 55 }
+          ]
+        },
+        {
+          "name": "Coconut Cake",
+          "portions": [
+            { "size": "200g", "price": 25 },
+            { "size": "500g", "price": 55 }
+          ]
+        },
+        {
+          "name": "Brownies",
+          "portions": [
+            { "size": "200g", "price": 25 },
+            { "size": "500g", "price": 55 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toffees",
+      "emoji": "🍬",
+      "name": "Fudge & Confectionery",
+      "servingSize": "20pc · 30pc · 40pc",
+      "note": "Hand-pulled & crafted in small batches",
+      "items": [
+        {
+          "name": "Milk Toffee Fudge",
+          "portions": [
+            { "size": "20pc", "price": 17 },
+            { "size": "30pc", "price": 25 },
+            { "size": "40pc", "price": 35 }
+          ]
+        },
+        {
+          "name": "Coconut Fudge",
+          "portions": [
+            { "size": "20pc", "price": 17 },
+            { "size": "30pc", "price": 25 },
+            { "size": "40pc", "price": 35 }
+          ]
+        },
+        {
+          "name": "Potato Fudge",
+          "portions": [
+            { "size": "20pc", "price": 17 },
+            { "size": "30pc", "price": 25 },
+            { "size": "40pc", "price": 35 }
+          ]
+        },
+        {
+          "name": "Pineapple Fudge",
+          "portions": [
+            { "size": "20pc", "price": 17 },
+            { "size": "30pc", "price": 25 },
+            { "size": "40pc", "price": 35 }
+          ]
+        },
+        {
+          "name": "Coffee Toffee",
+          "portions": [
+            { "size": "20pc", "price": 17 },
+            { "size": "30pc", "price": 25 },
+            { "size": "40pc", "price": 35 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cookies",
+      "emoji": "🍪",
+      "name": "Baked Cookies",
+      "servingSize": "1 doz · 2 doz · 3 doz",
+      "items": [
+        {
+          "name": "Chocolate Chip",
+          "portions": [
+            { "size": "1dz", "price": 10 },
+            { "size": "2dz", "price": 19 },
+            { "size": "3dz", "price": 35 }
+          ]
+        },
+        {
+          "name": "Sugar Cookies",
+          "portions": [
+            { "size": "1dz", "price": 12 },
+            { "size": "2dz", "price": 15 },
+            { "size": "3dz", "price": 35 }
+          ]
+        },
+        {
+          "name": "Coconut Cookies",
+          "portions": [
+            { "size": "1dz", "price": 12 },
+            { "size": "2dz", "price": 23 },
+            { "size": "3dz", "price": 35 }
+          ]
+        },
+        {
+          "name": "Oatmeal Raisin / Choc",
+          "portions": [
+            { "size": "1dz", "price": 12 },
+            { "size": "2dz", "price": 23 },
+            { "size": "3dz", "price": 35 }
+          ]
+        },
+        {
+          "name": "Macademia Cookies",
+          "portions": [
+            { "size": "1dz", "price": 12 },
+            { "size": "2dz", "price": 23 },
+            { "size": "3dz", "price": 35 }
+          ]
+        },
+        {
+          "name": "Pineapple Cookies",
+          "portions": [
+            { "size": "1dz", "price": 12 },
+            { "size": "2dz", "price": 23 },
+            { "size": "3dz", "price": 35 }
+          ]
+        },
+        {
+          "name": "Snickerdoodle",
+          "portions": [
+            { "size": "1dz", "price": 8 },
+            { "size": "2dz", "price": 23 },
+            { "size": "3dz", "price": 35 }
+          ]
+        },
+        {
+          "name": "Peanut Butter",
+          "portions": [
+            { "size": "1dz", "price": 10 },
+            { "size": "2dz", "price": 23 },
+            { "size": "3dz", "price": 35 }
+          ]
+        }
+      ]
+    }
+  ],
+  "samplers": [
+    {
+      "id": "sweet-tooth-1",
+      "category": "Sweet Tooth Sampler Sets",
+      "categoryEmoji": "🍬",
+      "tier": "Glo's Favorite",
+      "name": "Sampler 1",
+      "price": 140,
+      "quantity": "40 pk",
+      "packaging": "Paper Bag Packaging",
+      "items": ["Milk Toffee", "Coconut Toffee", "Potato Toffee", "Pineapple Toffee", "Coffee Toffee"]
+    },
+    {
+      "id": "sweet-tooth-2",
+      "category": "Sweet Tooth Sampler Sets",
+      "categoryEmoji": "🍬",
+      "tier": "Best Seller",
+      "name": "Sampler 2",
+      "price": 165,
+      "quantity": "40 bx",
+      "packaging": "White Box Packaging",
+      "items": ["Milk Toffee", "Coconut Toffee", "Potato Toffee", "Pineapple Toffee", "Coffee Toffee"]
+    },
+    {
+      "id": "sweet-tooth-3",
+      "category": "Sweet Tooth Sampler Sets",
+      "categoryEmoji": "🍬",
+      "tier": "Elegant Set",
+      "name": "Sampler 3",
+      "price": 199,
+      "quantity": "40 bx",
+      "packaging": "Gift Box Packaging",
+      "items": ["Milk Toffee", "Coconut Toffee", "Potato Toffee", "Pineapple Toffee", "Coffee Toffee"]
+    },
+    {
+      "id": "cookie-1",
+      "category": "Cookie Monster Sampler Sets",
+      "categoryEmoji": "🍪",
+      "tier": "Bronze Set",
+      "name": "Sampler 1",
+      "price": 140,
+      "quantity": "40 pk",
+      "packaging": "Paper Bag Packaging",
+      "items": ["Chocolate Chip Cookie", "Sugar Cookie", "Oatmeal Cookie", "Pineapple Cookie", "Chocolate Cookie"]
+    },
+    {
+      "id": "cookie-2",
+      "category": "Cookie Monster Sampler Sets",
+      "categoryEmoji": "🍪",
+      "tier": "Silver Set",
+      "name": "Sampler 2",
+      "price": 165,
+      "quantity": "40 bx",
+      "packaging": "White Box Packaging",
+      "items": ["Chocolate Chip Cookie", "Sugar Cookie", "Oatmeal Cookie", "Pineapple Cookie", "Chocolate Cookie"]
+    },
+    {
+      "id": "cookie-3",
+      "category": "Cookie Monster Sampler Sets",
+      "categoryEmoji": "🍪",
+      "tier": "Gold Set",
+      "name": "Sampler 3",
+      "price": 180,
+      "quantity": "40 bx",
+      "packaging": "Gift Box Packaging",
+      "items": ["Chocolate Chip Cookie", "Sugar Cookie", "Oatmeal Cookie", "Pineapple Cookie", "Chocolate Cookie"]
+    }
+  ]
+}
