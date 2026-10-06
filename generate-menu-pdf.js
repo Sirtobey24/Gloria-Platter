@@ -98,6 +98,14 @@ const html = `<!DOCTYPE html>
       z-index: 1;
     }
 
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
     .logo-container {
       width: 48px;
       height: 48px;
@@ -106,6 +114,7 @@ const html = `<!DOCTYPE html>
       display: flex;
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
     }
 
     .logo-container img {
@@ -116,47 +125,40 @@ const html = `<!DOCTYPE html>
 
     .brand-title {
       font-family: "Playfair Display", Georgia, serif;
-      font-size: 26px;
+      font-size: 22px;
       font-weight: 700;
       color: var(--forest);
-      line-height: 1;
+      line-height: 1.1;
       letter-spacing: -0.01em;
+      margin: 0;
     }
 
     .brand-tagline {
       font-size: 8px;
-      font-weight: 700;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--orange);
-      margin-top: 4px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 3px 0 0 0;
+      display: block;
     }
 
     .sub-banner {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
+      display: block;
+      text-align: center;
       margin-top: 4px;
     }
 
     .sub-banner .divider-line {
-      height: 1px;
-      width: 70px;
-      background: linear-gradient(
-        90deg,
-        transparent,
-        var(--gold),
-        transparent
-      );
+      display: none;
     }
 
     .sub-banner span {
-      font-size: 8.5px;
-      font-weight: 700;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--forest);
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      display: block;
+      margin: 2px 0;
     }
 
     .section-label {
@@ -218,10 +220,11 @@ const html = `<!DOCTYPE html>
     }
 
     .portion-pill {
-      font-size: 7.5px;
+      font-size: 7px;
       color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.02em;
+      font-weight: 500;
     }
 
     .dish-list {
@@ -260,13 +263,18 @@ const html = `<!DOCTYPE html>
     .price-badge {
       display: inline-block;
       font-size: 7.5px;
-      background: var(--gold-light);
-      border: 0.5px solid var(--gold-border);
-      border-radius: 2px;
-      padding: 2px 4px;
-      color: var(--orange-dark);
-      font-weight: 600;
+      background: linear-gradient(135deg, #fff5e6 0%, #fffaf0 100%);
+      border: 0.75px solid var(--orange);
+      border-radius: 3px;
+      padding: 2.5px 5px;
+      color: var(--orange);
+      font-weight: 700;
       white-space: nowrap;
+    }
+
+    .price-badge small {
+      color: var(--muted);
+      font-weight: 500;
     }
 
     .toffee-note {
