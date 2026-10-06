@@ -51,8 +51,8 @@ const html = `<!DOCTYPE html>
       background: var(--cream);
       color: var(--ink);
       font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      font-size: 10px;
-      line-height: 1.35;
+      font-size: 11px;
+      line-height: 1.4;
     }
 
     .page {
@@ -110,17 +110,17 @@ const html = `<!DOCTYPE html>
 
     .brand-title {
       font-family: "Playfair Display", Georgia, serif;
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 700;
       color: var(--ink);
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
 
     .brand-tagline {
-      font-size: 7.5px;
+      font-size: 8.5px;
       color: var(--muted);
       font-style: italic;
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
 
     .sub-banner {
@@ -128,9 +128,9 @@ const html = `<!DOCTYPE html>
       align-items: center;
       justify-content: center;
       gap: 8px;
-      font-size: 7.5px;
+      font-size: 8.5px;
       color: var(--muted);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
 
     .divider-line {
@@ -149,10 +149,10 @@ const html = `<!DOCTYPE html>
 
     .section-label h3 {
       font-family: "Playfair Display", Georgia, serif;
-      font-size: 12px;
+      font-size: 14px;
       font-weight: 700;
       color: var(--forest);
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
 
     .section-label .bar {
@@ -185,14 +185,14 @@ const html = `<!DOCTYPE html>
     }
 
     .card-title {
-      font-size: 9px;
+      font-size: 10.5px;
       font-weight: 700;
       color: var(--forest);
       margin: 0;
     }
 
     .portion-pill {
-      font-size: 6.5px;
+      font-size: 7.5px;
       color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.02em;
@@ -220,7 +220,7 @@ const html = `<!DOCTYPE html>
     }
 
     .dish-name {
-      font-size: 7.8px;
+      font-size: 9px;
       font-weight: 600;
       color: var(--ink);
     }
@@ -228,16 +228,16 @@ const html = `<!DOCTYPE html>
     .dish-prices {
       display: flex;
       flex-wrap: wrap;
-      gap: 3px;
+      gap: 4px;
     }
 
     .price-badge {
       display: inline-block;
-      font-size: 6.5px;
+      font-size: 7.5px;
       background: var(--gold-light);
       border: 0.5px solid var(--gold-border);
       border-radius: 2px;
-      padding: 1px 3px;
+      padding: 2px 4px;
       color: var(--orange-dark);
       font-weight: 600;
       white-space: nowrap;
@@ -272,24 +272,24 @@ const html = `<!DOCTYPE html>
     }
 
     .sampler-category-title {
-      font-size: 9px;
+      font-size: 10.5px;
       font-weight: 700;
       color: var(--forest);
-      margin: 0 0 2px 0;
+      margin: 0 0 3px 0;
     }
 
     .sampler-category-badge {
-      font-size: 6.5px;
+      font-size: 7.5px;
       color: var(--muted);
       text-transform: uppercase;
       letter-spacing: 0.02em;
     }
 
     .sampler-includes {
-      font-size: 7px;
+      font-size: 8px;
       color: var(--ink);
-      margin-bottom: 4px;
-      line-height: 1.2;
+      margin-bottom: 5px;
+      line-height: 1.3;
     }
 
     .sampler-tiers {
@@ -313,44 +313,44 @@ const html = `<!DOCTYPE html>
     }
 
     .tier-tag {
-      font-size: 6px;
+      font-size: 7px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.03em;
       color: var(--orange-dark);
-      margin-bottom: 1px;
+      margin-bottom: 2px;
     }
 
     .tier-name {
       font-weight: 700;
-      font-size: 8px;
+      font-size: 9.5px;
       color: var(--forest);
       line-height: 1.1;
       margin-bottom: 2px;
     }
 
     .tier-price {
-      font-size: 10px;
+      font-size: 11.5px;
       font-weight: 700;
       font-family: "Playfair Display", Georgia, serif;
       color: var(--orange);
-      margin-bottom: 1px;
+      margin-bottom: 2px;
     }
 
     .tier-price small {
-      font-size: 6px;
+      font-size: 7.5px;
       font-family: "DM Sans", sans-serif;
       color: var(--muted);
       font-weight: 600;
     }
 
     .tier-packaging {
-      font-size: 6px;
+      font-size: 7px;
       color: var(--muted-dark);
-      line-height: 1.2;
+      line-height: 1.3;
       border-top: 1px dashed #ebd8c8;
-      padding-top: 2px;
-      margin-top: 2px;
+      padding-top: 3px;
+      margin-top: 3px;
     }
 
     .order-footer {
@@ -366,24 +366,24 @@ const html = `<!DOCTYPE html>
 
     .footer-col-left h4 {
       font-family: "Playfair Display", Georgia, serif;
-      font-size: 9px;
+      font-size: 10.5px;
       color: var(--gold);
-      margin-bottom: 1px;
+      margin-bottom: 2px;
     }
 
     .footer-col-left p {
-      font-size: 7px;
+      font-size: 8px;
       color: #d6e1d9;
-      line-height: 1.25;
+      line-height: 1.3;
     }
 
     .footer-col-right {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 4px;
-      font-size: 7px;
+      gap: 5px;
+      font-size: 8px;
       color: #e4ece7;
-      margin-top: 4px;
+      margin-top: 5px;
     }
 
     .policy-item {
@@ -398,9 +398,9 @@ const html = `<!DOCTYPE html>
 
     .bottom-copyright {
       text-align: center;
-      font-size: 6.5px;
+      font-size: 7.5px;
       color: var(--muted);
-      margin-top: 3px;
+      margin-top: 4px;
       position: relative;
       z-index: 2;
     }
