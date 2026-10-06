@@ -99,88 +99,114 @@ const html = `<!DOCTYPE html>
     }
 
     .logo-container {
-      width: 40px;
-      margin: 0 auto 4px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .logo-container img {
-      width: 100%;
+      width: 155%;
       height: auto;
+      object-fit: cover;
     }
 
     .brand-title {
       font-family: "Playfair Display", Georgia, serif;
-      font-size: 18px;
+      font-size: 26px;
       font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 3px;
+      color: var(--forest);
+      line-height: 1;
+      letter-spacing: -0.01em;
     }
 
     .brand-tagline {
-      font-size: 8.5px;
-      color: var(--muted);
-      font-style: italic;
-      margin-bottom: 8px;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-top: 4px;
     }
 
     .sub-banner {
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      font-size: 8.5px;
-      color: var(--muted);
-      margin-bottom: 8px;
+      gap: 10px;
+      margin-top: 4px;
     }
 
-    .divider-line {
-      display: inline-block;
-      width: 20px;
-      height: 0.5px;
-      background: var(--line);
+    .sub-banner .divider-line {
+      height: 1px;
+      width: 70px;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        var(--gold),
+        transparent
+      );
+    }
+
+    .sub-banner span {
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--forest);
     }
 
     .section-label {
-      text-align: center;
-      margin: 8px 0 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
       position: relative;
-      z-index: 1;
+      z-index: 2;
     }
 
     .section-label h3 {
       font-family: "Playfair Display", Georgia, serif;
-      font-size: 14px;
+      font-size: 11px;
       font-weight: 700;
       color: var(--forest);
-      margin-bottom: 3px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
     }
 
     .section-label .bar {
+      flex: 1;
       height: 1px;
       background: var(--line);
-      margin: 2px 0;
     }
 
     .alacarte-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-columns: 1.08fr 0.88fr 1.04fr;
       gap: 8px;
-      margin-bottom: 6px;
+      margin-bottom: 8px;
       position: relative;
-      z-index: 1;
+      z-index: 2;
     }
 
     .menu-card {
-      border: 0.75px solid var(--line);
-      border-radius: 4px;
-      padding: 6px;
       background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 8px;
+      box-shadow: 0 2px 6px rgba(32, 59, 50, 0.03);
     }
 
     .menu-card-head {
       display: flex;
-      flex-direction: column;
-      gap: 2px;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1.2px solid var(--line);
+      padding-bottom: 4px;
       margin-bottom: 4px;
     }
 
@@ -261,10 +287,11 @@ const html = `<!DOCTYPE html>
     }
 
     .sampler-category-card {
-      border: 0.75px solid var(--line);
-      border-radius: 4px;
-      padding: 6px;
       background: var(--paper);
+      border: 1.2px solid #dfd3c3;
+      border-radius: 8px;
+      padding: 8px 10px;
+      box-shadow: 0 2px 6px rgba(32, 59, 50, 0.04);
     }
 
     .sampler-header {
@@ -299,9 +326,10 @@ const html = `<!DOCTYPE html>
     }
 
     .tier-box {
-      border: 0.75px solid var(--line);
-      border-radius: 3px;
-      padding: 4px 5px;
+      background: #faf8f3;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      padding: 5px 6px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
