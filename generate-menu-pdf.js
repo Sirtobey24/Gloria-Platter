@@ -5,6 +5,8 @@ const path = require('path');
 const { execSync } = require('child_process');
 
 const menuData = JSON.parse(fs.readFileSync('menu-data.json', 'utf8'));
+const logoBase64 = fs.readFileSync('images/NewLogo.png', 'base64');
+const logoDataUrl = `data:image/png;base64,${logoBase64}`;
 
 const html = `<!DOCTYPE html>
 <html lang="en">
@@ -413,7 +415,7 @@ const html = `<!DOCTYPE html>
     <header>
       <div class="brand-wrap">
         <div class="logo-container">
-          <img src="images/NewLogo.png" alt="Glo's Sweet Shop Logo" />
+          <img src="${logoDataUrl}" alt="Glo's Sweet Shop Logo" />
         </div>
         <div>
           <h1 class="brand-title">Glo's Sweet Shop by Ms. Gloria</h1>
@@ -529,7 +531,7 @@ fs.writeFileSync('/tmp/menu-pdf-temp.html', html);
 
 // Generate PDF using Chrome headless
 const chromePath = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const outputPath = path.join(__dirname, 'Glos_Sweet_Shop_Menu.pdf');
+const outputPath = path.join(__dirname, "Glo's Sweet Shop Menu.pdf");
 
 try {
   execSync(`"${chromePath}" --headless --disable-gpu --print-to-pdf="${outputPath}" file:///tmp/menu-pdf-temp.html`, {
