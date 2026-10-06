@@ -20,13 +20,10 @@ Stop the server with <kbd>Ctrl</kbd> + <kbd>C</kbd>.
 
 ## Generate the PDF menu
 
-Run this from the project root whenever `menu.html` changes:
+Run this from the project root whenever `menu-data.json` changes:
 
 ```bash
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
-  --headless --disable-gpu \
-  --print-to-pdf="Glo's Sweet Shop Menu.pdf" \
-  file:///Users/sean/Documents/Gloria-Platter/menu.html
+node generate-menu-pdf.js
 ```
 
 The output file `Glos_Sweet_Shop_Menu.pdf` is git-ignored (generated artifact).
