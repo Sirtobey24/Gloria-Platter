@@ -5,6 +5,8 @@ async function loadMenuData() {
   try {
     const response = await fetch('menu-data.json');
     menuData = await response.json();
+    menuData.categories.forEach(c => c.items = c.items.filter(i => i.active !== false));
+    menuData.samplers = menuData.samplers.filter(s => s.active !== false);
     return menuData;
   } catch (error) {
     console.error('Failed to load menu data:', error);

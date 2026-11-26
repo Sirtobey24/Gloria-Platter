@@ -5,6 +5,8 @@ const path = require('path');
 const { execSync } = require('child_process');
 
 const menuData = JSON.parse(fs.readFileSync('menu-data.json', 'utf8'));
+menuData.categories.forEach(c => c.items = c.items.filter(i => i.active !== false));
+menuData.samplers = menuData.samplers.filter(s => s.active !== false);
 const logoBase64 = fs.readFileSync('images/NewLogo.png', 'base64');
 const logoDataUrl = `data:image/png;base64,${logoBase64}`;
 
