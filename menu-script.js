@@ -3,7 +3,7 @@ let menuData = null;
 async function loadMenuData() {
   if (menuData) return menuData;
   try {
-    const response = await fetch('menu-data.json');
+    const response = await fetch('menu-data.json', { cache: 'no-cache' });
     menuData = await response.json();
     menuData.categories.forEach(c => c.items = c.items.filter(i => i.active !== false));
     menuData.samplers = menuData.samplers.filter(s => s.active !== false);

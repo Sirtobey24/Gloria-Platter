@@ -4,55 +4,115 @@
       "id": "cakes",
       "emoji": "🍰",
       "name": "Signature Cakes",
-      "servingSize": "200g · 500g",
+      "servingSize": "200g · 500g · 1 Roll",
       "items": [
         {
           "name": "Sri Lankan Love Cake",
           "portions": [
-            { "size": "200g", "price": 50 },
-            { "size": "500g", "price": 110 }
+            {
+              "size": "200g",
+              "price": 50
+            },
+            {
+              "size": "500g",
+              "price": 110
+            }
           ]
         },
         {
-          "name": "Fruit & Nut Cake",
+          "name": "Christmas Cake (Fruit & Nut)",
           "portions": [
-            { "size": "200g", "price": 55 },
-            { "size": "500g", "price": 130 }
+            {
+              "size": "200g",
+              "price": 55
+            },
+            {
+              "size": "500g",
+              "price": 130
+            }
           ]
         },
         {
           "name": "Date Cake",
           "portions": [
-            { "size": "200g", "price": 30 },
-            { "size": "500g", "price": 60 }
+            {
+              "size": "200g",
+              "price": 30
+            },
+            {
+              "size": "500g",
+              "price": 60
+            }
           ]
         },
         {
           "name": "Pineapple Upside-Down Cake",
           "portions": [
-            { "size": "200g", "price": 30 },
-            { "size": "500g", "price": 60 }
+            {
+              "size": "200g",
+              "price": 30
+            },
+            {
+              "size": "500g",
+              "price": 60
+            }
           ]
         },
         {
           "name": "Banana Nut Bread",
           "portions": [
-            { "size": "200g", "price": 25 },
-            { "size": "500g", "price": 55 }
+            {
+              "size": "200g",
+              "price": 25
+            },
+            {
+              "size": "500g",
+              "price": 55
+            }
           ]
         },
         {
           "name": "Coconut Cake",
           "portions": [
-            { "size": "200g", "price": 25 },
-            { "size": "500g", "price": 55 }
+            {
+              "size": "200g",
+              "price": 25
+            },
+            {
+              "size": "500g",
+              "price": 55
+            }
           ]
         },
         {
           "name": "Brownies",
           "portions": [
-            { "size": "200g", "price": 25 },
-            { "size": "500g", "price": 55 }
+            {
+              "size": "200g",
+              "price": 25
+            },
+            {
+              "size": "500g",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Chocolate Roll",
+          "portions": [
+            {
+              "size": "1 Roll",
+              "price": 28
+            }
+          ]
+        },
+        {
+          "name": "Pumpkin Roll",
+          "portions": [
+            {
+              "size": "1 Roll",
+              "price": 30
+            }
           ]
         }
       ]
@@ -67,41 +127,95 @@
         {
           "name": "Milk Toffee Fudge",
           "portions": [
-            { "size": "20pc", "price": 17 },
-            { "size": "30pc", "price": 25 },
-            { "size": "40pc", "price": 35 }
+            {
+              "size": "20pc",
+              "price": 24
+            },
+            {
+              "size": "30pc",
+              "price": 32
+            },
+            {
+              "size": "40pc",
+              "price": 45
+            }
           ]
         },
         {
           "name": "Coconut Fudge",
           "portions": [
-            { "size": "20pc", "price": 17 },
-            { "size": "30pc", "price": 25 },
-            { "size": "40pc", "price": 35 }
+            {
+              "size": "20pc",
+              "price": 26
+            },
+            {
+              "size": "30pc",
+              "price": 34
+            },
+            {
+              "size": "40pc",
+              "price": 50
+            }
           ]
         },
         {
           "name": "Potato Fudge",
           "portions": [
-            { "size": "20pc", "price": 17 },
-            { "size": "30pc", "price": 25 },
-            { "size": "40pc", "price": 35 }
+            {
+              "size": "20pc",
+              "price": 26
+            },
+            {
+              "size": "30pc",
+              "price": 34
+            },
+            {
+              "size": "40pc",
+              "price": 50
+            }
           ]
         },
         {
           "name": "Pineapple Fudge",
           "portions": [
-            { "size": "20pc", "price": 17 },
-            { "size": "30pc", "price": 25 },
-            { "size": "40pc", "price": 35 }
+            {
+              "size": "20pc",
+              "price": 26
+            },
+            {
+              "size": "30pc",
+              "price": 34
+            },
+            {
+              "size": "40pc",
+              "price": 50
+            }
           ]
         },
         {
           "name": "Coffee Toffee",
           "portions": [
-            { "size": "20pc", "price": 17 },
-            { "size": "30pc", "price": 25 },
-            { "size": "40pc", "price": 35 }
+            {
+              "size": "20pc",
+              "price": 24
+            },
+            {
+              "size": "30pc",
+              "price": 32
+            },
+            {
+              "size": "40pc",
+              "price": 45
+            }
+          ]
+        },
+        {
+          "name": "Deep Fried Oreos",
+          "portions": [
+            {
+              "size": "1 Doz",
+              "price": 14
+            }
           ]
         }
       ]
@@ -110,70 +224,407 @@
       "id": "cookies",
       "emoji": "🍪",
       "name": "Baked Cookies",
-      "servingSize": "1 doz · 2 doz · 3 doz",
+      "servingSize": "1 doz · 2 doz",
       "items": [
         {
           "name": "Chocolate Chip",
           "portions": [
-            { "size": "1dz", "price": 10 },
-            { "size": "2dz", "price": 19 },
-            { "size": "3dz", "price": 35 }
+            {
+              "size": "1dz",
+              "price": 14
+            },
+            {
+              "size": "2dz",
+              "price": 26
+            }
           ]
         },
         {
           "name": "Sugar Cookies",
           "portions": [
-            { "size": "1dz", "price": 12 },
-            { "size": "2dz", "price": 15 },
-            { "size": "3dz", "price": 35 }
+            {
+              "size": "1dz",
+              "price": 20
+            },
+            {
+              "size": "2dz",
+              "price": 38
+            }
           ]
         },
         {
           "name": "Coconut Cookies",
           "portions": [
-            { "size": "1dz", "price": 12 },
-            { "size": "2dz", "price": 23 },
-            { "size": "3dz", "price": 35 }
+            {
+              "size": "1dz",
+              "price": 14
+            },
+            {
+              "size": "2dz",
+              "price": 26
+            }
           ]
         },
         {
           "name": "Oatmeal Raisin / Choc",
           "portions": [
-            { "size": "1dz", "price": 12 },
-            { "size": "2dz", "price": 23 },
-            { "size": "3dz", "price": 35 }
+            {
+              "size": "1dz",
+              "price": 14
+            },
+            {
+              "size": "2dz",
+              "price": 26
+            }
           ]
         },
         {
           "name": "Macademia Cookies",
           "portions": [
-            { "size": "1dz", "price": 12 },
-            { "size": "2dz", "price": 23 },
-            { "size": "3dz", "price": 35 }
+            {
+              "size": "1dz",
+              "price": 20
+            },
+            {
+              "size": "2dz",
+              "price": 38
+            }
           ]
         },
         {
           "name": "Pineapple Cookies",
           "portions": [
-            { "size": "1dz", "price": 12 },
-            { "size": "2dz", "price": 23 },
-            { "size": "3dz", "price": 35 }
+            {
+              "size": "1dz",
+              "price": 14
+            },
+            {
+              "size": "2dz",
+              "price": 26
+            }
           ]
         },
         {
           "name": "Snickerdoodle",
           "portions": [
-            { "size": "1dz", "price": 8 },
-            { "size": "2dz", "price": 23 },
-            { "size": "3dz", "price": 35 }
+            {
+              "size": "1dz",
+              "price": 11
+            },
+            {
+              "size": "2dz",
+              "price": 20
+            }
           ]
         },
         {
           "name": "Peanut Butter",
           "portions": [
-            { "size": "1dz", "price": 10 },
-            { "size": "2dz", "price": 23 },
-            { "size": "3dz", "price": 35 }
+            {
+              "size": "1dz",
+              "price": 12
+            },
+            {
+              "size": "2dz",
+              "price": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "emoji": "🍹",
+      "name": "Sips & Chill ",
+      "servingSize": "1/2 gallon · 1 gallon",
+      "items": [
+        {
+          "name": "Falooda w/ Vanilla Ice Cream",
+          "portions": [
+            {
+              "size": "1/2 gallon",
+              "price": 40
+            },
+            {
+              "size": "1 gallon",
+              "price": 60
+            }
+          ]
+        },
+        {
+          "name": "Sri Lankan Iced Coffee",
+          "portions": [
+            {
+              "size": "1/2 gallon",
+              "price": 40
+            },
+            {
+              "size": "1 gallon",
+              "price": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "savories",
+      "emoji": "🧆",
+      "name": "Savory Fixes ",
+      "servingSize": "10 count · 20 count",
+      "items": [
+        {
+          "name": "Potato Cheese Balls (Veg)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 18
+            },
+            {
+              "size": "20 count",
+              "price": 32
+            }
+          ]
+        },
+        {
+          "name": "Deep Fried Potato & Carrot Rolls (Chinese Rolls)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 22
+            },
+            {
+              "size": "20 count",
+              "price": 42
+            }
+          ]
+        },
+        {
+          "name": "Deep Fried Tuna Rolls (Chinese Rolls)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 25
+            },
+            {
+              "size": "20 count",
+              "price": 48
+            }
+          ]
+        },
+        {
+          "name": "Deep Fried Chicken Rolls (Chinese Rolls)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 30
+            },
+            {
+              "size": "20 count",
+              "price": 56
+            }
+          ]
+        },
+        {
+          "name": "Deep Fried Potato & Carrot Balls (Cutlets)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 17
+            },
+            {
+              "size": "20 count",
+              "price": 34
+            }
+          ]
+        },
+        {
+          "name": "Deep Fried Chicken Potato Balls (Cutlets)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 20
+            },
+            {
+              "size": "20 count",
+              "price": 38
+            }
+          ]
+        },
+        {
+          "name": "Tuna & Potato Balls (Fish Cutlets)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 18
+            },
+            {
+              "size": "20 count",
+              "price": 34
+            }
+          ]
+        },
+        {
+          "name": "Deep Fried Potatoes & Peas Samosas",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 27
+            },
+            {
+              "size": "20 count",
+              "price": 52
+            }
+          ]
+        },
+        {
+          "name": "Deep Fried Potatoes & Beef Samosas",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 30
+            },
+            {
+              "size": "20 count",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Tuna & Potato Puff Pastries",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 30
+            },
+            {
+              "size": "20 count",
+              "price": 56
+            }
+          ]
+        },
+        {
+          "name": "Dahl Vade",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 20
+            },
+            {
+              "size": "20 count",
+              "price": 38
+            }
+          ]
+        },
+        {
+          "name": "Masala Vade (Ulundu)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 25
+            },
+            {
+              "size": "20 count",
+              "price": 46
+            }
+          ]
+        },
+        {
+          "name": "Breakfast Burrito (Taters, Egg, Cheese)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 80
+            },
+            {
+              "size": "20 count",
+              "price": 155
+            }
+          ]
+        },
+        {
+          "name": "Veg Stuffed & Fried Banana Peppers",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 40
+            },
+            {
+              "size": "20 count",
+              "price": 75
+            }
+          ]
+        },
+        {
+          "name": "Tuna Stuffed & Fried Banana Peppers",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 50
+            },
+            {
+              "size": "20 count",
+              "price": 95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "emoji": "🌶️",
+      "name": "Extra Kick",
+      "servingSize": "5 oz · 10 oz",
+      "items": [
+        {
+          "name": "Chili Oil Paste",
+          "portions": [
+            {
+              "size": "5 oz",
+              "price": 12
+            },
+            {
+              "size": "10 oz",
+              "price": 22
+            }
+          ]
+        },
+        {
+          "name": "Mint Sambal/Chutney",
+          "portions": [
+            {
+              "size": "5 oz",
+              "price": 12
+            },
+            {
+              "size": "10 oz",
+              "price": 22
+            }
+          ]
+        },
+        {
+          "name": "Salsa",
+          "portions": [
+            {
+              "size": "5 oz",
+              "price": 12
+            },
+            {
+              "size": "10 oz",
+              "price": 22
+            }
+          ]
+        },
+        {
+          "name": "Coconut (Pol) Sambal",
+          "portions": [
+            {
+              "size": "5 oz",
+              "price": 12
+            },
+            {
+              "size": "10 oz",
+              "price": 22
+            }
           ]
         }
       ]
@@ -189,7 +640,13 @@
       "price": 140,
       "quantity": "40 pk",
       "packaging": "Paper Bag Packaging",
-      "items": ["Milk Toffee", "Coconut Toffee", "Potato Toffee", "Pineapple Toffee", "Coffee Toffee"]
+      "items": [
+        "Milk Toffee",
+        "Coconut Toffee",
+        "Potato Toffee",
+        "Pineapple Toffee",
+        "Coffee Toffee"
+      ]
     },
     {
       "id": "sweet-tooth-2",
@@ -200,7 +657,13 @@
       "price": 165,
       "quantity": "40 bx",
       "packaging": "White Box Packaging",
-      "items": ["Milk Toffee", "Coconut Toffee", "Potato Toffee", "Pineapple Toffee", "Coffee Toffee"]
+      "items": [
+        "Milk Toffee",
+        "Coconut Toffee",
+        "Potato Toffee",
+        "Pineapple Toffee",
+        "Coffee Toffee"
+      ]
     },
     {
       "id": "sweet-tooth-3",
@@ -211,7 +674,13 @@
       "price": 199,
       "quantity": "40 bx",
       "packaging": "Gift Box Packaging",
-      "items": ["Milk Toffee", "Coconut Toffee", "Potato Toffee", "Pineapple Toffee", "Coffee Toffee"]
+      "items": [
+        "Milk Toffee",
+        "Coconut Toffee",
+        "Potato Toffee",
+        "Pineapple Toffee",
+        "Coffee Toffee"
+      ]
     },
     {
       "id": "cookie-1",
@@ -222,7 +691,13 @@
       "price": 140,
       "quantity": "40 pk",
       "packaging": "Paper Bag Packaging",
-      "items": ["Chocolate Chip Cookie", "Sugar Cookie", "Oatmeal Cookie", "Pineapple Cookie", "Chocolate Cookie"]
+      "items": [
+        "Chocolate Chip Cookie",
+        "Sugar Cookie",
+        "Oatmeal Cookie",
+        "Pineapple Cookie",
+        "Chocolate Cookie"
+      ]
     },
     {
       "id": "cookie-2",
@@ -233,7 +708,13 @@
       "price": 165,
       "quantity": "40 bx",
       "packaging": "White Box Packaging",
-      "items": ["Chocolate Chip Cookie", "Sugar Cookie", "Oatmeal Cookie", "Pineapple Cookie", "Chocolate Cookie"]
+      "items": [
+        "Chocolate Chip Cookie",
+        "Sugar Cookie",
+        "Oatmeal Cookie",
+        "Pineapple Cookie",
+        "Chocolate Cookie"
+      ]
     },
     {
       "id": "cookie-3",
@@ -244,7 +725,13 @@
       "price": 180,
       "quantity": "40 bx",
       "packaging": "Gift Box Packaging",
-      "items": ["Chocolate Chip Cookie", "Sugar Cookie", "Oatmeal Cookie", "Pineapple Cookie", "Chocolate Cookie"]
+      "items": [
+        "Chocolate Chip Cookie",
+        "Sugar Cookie",
+        "Oatmeal Cookie",
+        "Pineapple Cookie",
+        "Chocolate Cookie"
+      ]
     }
   ]
 }

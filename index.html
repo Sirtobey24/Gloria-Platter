@@ -818,8 +818,18 @@
         color: #fff;
       }
 
-      .button--zelle:hover {
-        background: #5817ad;
+      .zelle-info {
+        cursor: text;
+      }
+
+      .zelle-info:hover {
+        transform: none;
+        background: #6d1ed4;
+      }
+
+      .zelle-number {
+        user-select: all;
+        letter-spacing: 0.02em;
       }
 
       .order-note {
@@ -1121,10 +1131,9 @@
       <section class="hero">
         <div class="hero-copy">
           <span class="eyebrow">Homemade Flavor-packed Treats.</span>
-          <h1>Your local sweets dealer.</h1>
+          <h1>Your Hometown Treat Maker.</h1>
           <p>
-            Share the sweetness or keep it all for yourself! Discover your new
-            favorite homemade treat at Glo's Sweet Shop today!
+            Hometown treat maker: Small-batch sweets, bold savories, house dips & refreshing sips.
           </p>
           <div class="hero-actions">
             <a class="button" href="#menu">Explore the menu</a
@@ -1275,7 +1284,7 @@
         <div class="order-actions">
           <a
             class="button button--light"
-            href="https://wa.me/15551234567?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20some%20sweets%20and%20treats."
+            href="https://wa.me/19493932610?text=Hi%20Gloria!%20I%27d%20like%20to%20order%20some%20sweets%20and%20treats."
             target="_blank"
             rel="noreferrer"
             >Start an order on WhatsApp</a
@@ -1286,13 +1295,9 @@
             rel="noreferrer"
             >Pay with Venmo</a
           >
-          <a
-            class="button button--zelle"
-            href="https://www.zellepay.com/"
-            target="_blank"
-            rel="noreferrer"
-            >Pay with Zelle</a
-          >
+          <div class="button button--zelle zelle-info">
+            Zelle:&nbsp;<span class="zelle-number">(949) 393-2610</span>
+          </div>
         </div>
       </section>
     </main>
@@ -1305,7 +1310,7 @@
     </footer>
     <script src="menu-script.js"></script>
     <script>
-      document.addEventListener('DOMContentLoaded', () => initMenu('index'));
+      document.addEventListener("DOMContentLoaded", () => initMenu("index"));
     </script>
   </body>
 </html>
