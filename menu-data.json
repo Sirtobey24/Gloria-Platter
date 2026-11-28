@@ -1,8 +1,25 @@
 {
   "dietaryTags": {
-    "nuts": { "emoji": "🥜", "label": "Contains nuts" },
-    "milk": { "emoji": "🥛", "label": "Contains milk" },
-    "vegetarian": { "emoji": "🌱", "label": "Vegetarian" }
+    "nuts": {
+      "emoji": "🥜",
+      "label": "Contains nuts"
+    },
+    "milk": {
+      "emoji": "🥛",
+      "label": "Contains milk"
+    },
+    "vegetarian": {
+      "emoji": "🌱",
+      "label": "Vegetarian"
+    },
+    "cold": {
+      "emoji": "❄️",
+      "label": "Cold"
+    },
+    "hot": {
+      "emoji": "♨️",
+      "label": "Hot"
+    }
   },
   "categories": [
     {
@@ -99,6 +116,15 @@
             {
               "size": "500g",
               "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Strawberry Jam Filled Swiss Roll",
+          "portions": [
+            {
+              "size": "1 Roll",
+              "price": 30
             }
           ]
         },
@@ -334,62 +360,28 @@
               "price": 22
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "beverages",
-      "emoji": "🍹",
-      "name": "Sips & Chill ",
-      "servingSize": "1/2 gallon · 1 gallon",
-      "items": [
-        {
-          "name": "Falooda w/ Vanilla Ice Cream",
-          "portions": [
-            {
-              "size": "1/2 gallon",
-              "price": 40
-            },
-            {
-              "size": "1 gallon",
-              "price": 60
-            }
-          ]
         },
         {
-          "name": "Sri Lankan Iced Coffee",
+          "name": "Jam-Filled Cookies",
           "portions": [
             {
-              "size": "1/2 gallon",
-              "price": 40
+              "size": "1dz",
+              "price": 25
             },
             {
-              "size": "1 gallon",
-              "price": 60
+              "size": "2dz",
+              "price": 48
             }
           ]
         }
       ]
     },
     {
-      "id": "savories",
+      "id": "rolls-cutlets",
       "emoji": "🧆",
-      "name": "Savory Fixes ",
+      "name": "Rolls & Cutlets",
       "servingSize": "10 count · 20 count",
       "items": [
-        {
-          "name": "Potato Cheese Balls (Veg)",
-          "portions": [
-            {
-              "size": "10 count",
-              "price": 18
-            },
-            {
-              "size": "20 count",
-              "price": 32
-            }
-          ]
-        },
         {
           "name": "Deep Fried Potato & Carrot Rolls (Chinese Rolls)",
           "portions": [
@@ -469,6 +461,27 @@
           ]
         },
         {
+          "name": "Potato Cheese Balls (Veg)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 18
+            },
+            {
+              "size": "20 count",
+              "price": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "samosas-vade",
+      "emoji": "🥟",
+      "name": "Samosas, Puffs & Vade",
+      "servingSize": "10 count · 20 count",
+      "items": [
+        {
           "name": "Deep Fried Potatoes & Peas Samosas",
           "portions": [
             {
@@ -534,18 +547,26 @@
           ]
         },
         {
-          "name": "Breakfast Burrito (Taters, Egg, Cheese)",
+          "name": "Pakora",
           "portions": [
             {
               "size": "10 count",
-              "price": 80
+              "price": 20
             },
             {
               "size": "20 count",
-              "price": 155
+              "price": 35
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "peppers-burritos",
+      "emoji": "🫑",
+      "name": "Stuffed Peppers & Burritos",
+      "servingSize": "10 count · 20 count",
+      "items": [
         {
           "name": "Veg Stuffed & Fried Banana Peppers",
           "portions": [
@@ -569,6 +590,587 @@
             {
               "size": "20 count",
               "price": 95
+            }
+          ]
+        },
+        {
+          "name": "Breakfast Burrito (Taters, Egg, Cheese)",
+          "portions": [
+            {
+              "size": "10 count",
+              "price": 80
+            },
+            {
+              "size": "20 count",
+              "price": 155
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international-meals",
+      "emoji": "🌎",
+      "name": "International Meals",
+      "servingSize": "1/2 tray · Meal Set ",
+      "items": [
+        {
+          "name": "Sri Lankan Chicken Curry",
+          "portions": [
+            {
+              "size": "½ tray",
+              "price": 75
+            }
+          ]
+        },
+        {
+          "name": "Nasi Goreng with Eggs",
+          "tags": [
+            "vegetarian"
+          ],
+          "portions": [
+            {
+              "size": "½ tray",
+              "price": 70
+            }
+          ],
+          "addOns": [
+            {
+              "name": "Chicken & shrimp",
+              "price": 20
+            }
+          ]
+        },
+        {
+          "name": "Parata Kottu",
+          "tags": [
+            "vegetarian"
+          ],
+          "portions": [
+            {
+              "size": "½ tray",
+              "price": 80
+            }
+          ],
+          "addOns": [
+            {
+              "name": "Chicken",
+              "price": 10
+            },
+            {
+              "name": "Beef",
+              "price": 15
+            }
+          ]
+        },
+        {
+          "name": "Thosai Meal",
+          "description": "8 masala thosai, 12 plain thosai, coconut sambal & vegetable sambar",
+          "portions": [
+            {
+              "size": "Meal set",
+              "price": 75
+            }
+          ]
+        },
+        {
+          "name": "Deviled Beef",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 110
+            }
+          ]
+        },
+        {
+          "name": "Deviled Chicken",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 95
+            }
+          ]
+        },
+        {
+          "name": "Garlic Chili Green Beans",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wraps-plates",
+      "emoji": "🌯",
+      "name": "Wraps & Plates",
+      "items": [
+        {
+          "name": "Chickpea Melt Wrap",
+          "tags": [
+            "vegetarian"
+          ],
+          "description": "Sealed in a Crimpit",
+          "portions": [
+            {
+              "size": "2 wraps",
+              "price": 18
+            }
+          ]
+        },
+        {
+          "name": "BBQ Chicken Melt Wrap",
+          "portions": [
+            {
+              "size": "2 wraps",
+              "price": 20
+            }
+          ]
+        },
+        {
+          "name": "Egg, Ham & Cheese Melt Wrap",
+          "portions": [
+            {
+              "size": "2 wraps",
+              "price": 20
+            }
+          ]
+        },
+        {
+          "name": "Burrito Grande",
+          "description": "Egg, taters, mozzarella & beef",
+          "portions": [
+            {
+              "size": "6 count",
+              "price": 72
+            }
+          ]
+        },
+        {
+          "name": "Stuffed Chicken Breast",
+          "description": "Cream cheese & spring onion, breaded and baked",
+          "portions": [
+            {
+              "size": "2 pieces",
+              "price": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dessert",
+      "emoji": "🍮",
+      "name": "Dessert Platters",
+      "servingSize": "1/2 tray",
+      "items": [
+        {
+          "name": "Marshmallow Pineapple Pudding",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 40
+            }
+          ]
+        },
+        {
+          "name": "Walappan",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 70
+            }
+          ]
+        },
+        {
+          "name": "Caramel Pudding",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 35
+            }
+          ]
+        },
+        {
+          "name": "Chocolate Eclair Cake / Buscuit Pudding",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 45
+            }
+          ]
+        },
+        {
+          "name": "Knickerbocker Glory",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Bread Pudding w/Pineapple",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 40
+            }
+          ]
+        },
+        {
+          "name": "Southern Walnut & Pineapple Salad Dessert",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 40
+            }
+          ]
+        },
+        {
+          "name": "Tapioca Dessert w/Jaggery",
+          "portions": [
+            {
+              "size": "1/2 tray",
+              "price": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coffee-tea",
+      "emoji": "☕",
+      "name": "Coffee & Tea",
+      "servingSize": "4 Cups · 8 Cups",
+      "items": [
+        {
+          "name": "Sri Lankan Iced Coffee ❄️🥛",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 40
+            },
+            {
+              "size": "8 Cups",
+              "price": 60
+            }
+          ]
+        },
+        {
+          "name": "Iced Tea ❄️🥛",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Masala Tea ♨️🥛",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 20
+            },
+            {
+              "size": "8 Cups",
+              "price": 35
+            }
+          ]
+        },
+        {
+          "name": "French Vanilla Coffee ♨️🥛",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 25
+            },
+            {
+              "size": "8 Cups",
+              "price": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "creamy-sips",
+      "emoji": "🥭",
+      "name": "Creamy Sips",
+      "servingSize": "4 Cups · 8 Cups",
+      "items": [
+        {
+          "name": "Mango Lassi Milkshake",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Avocado Milkshake",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Chocolate Milkshake",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Banana Milkshake",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Oreo Milkshake",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 40
+            },
+            {
+              "size": "8 Cups",
+              "price": 60
+            }
+          ]
+        },
+        {
+          "name": "Strawberry Frappuccino",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Chocolate Horchata",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 50
+            }
+          ]
+        },
+        {
+          "name": "Falooda w/ Vanilla Ice Cream",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 40
+            },
+            {
+              "size": "8 Cups",
+              "price": 60
+            }
+          ]
+        },
+        {
+          "name": "Sago (Tapioca) Drink",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fresh-juices",
+      "emoji": "🍊",
+      "name": "Fresh Juices",
+      "servingSize": "4 Cups · 8 Cups",
+      "items": [
+        {
+          "name": "Freshly Squeezed Orange Juice w/ apple slices",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 50
+            }
+          ]
+        },
+        {
+          "name": "Watermelon Juice",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Harry Potter Pumpkin Juice",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 40
+            },
+            {
+              "size": "8 Cups",
+              "price": 60
+            }
+          ]
+        },
+        {
+          "name": "Papaya Juice",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Apricot Juice",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Pomegranate Juice",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 40
+            },
+            {
+              "size": "8 Cups",
+              "price": 60
+            }
+          ]
+        },
+        {
+          "name": "Lime Juice",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 50
+            }
+          ]
+        },
+        {
+          "name": "Lemon Juice",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 50
+            }
+          ]
+        },
+        {
+          "name": "Straberry Lemonade",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 30
+            },
+            {
+              "size": "8 Cups",
+              "price": 50
+            }
+          ]
+        },
+        {
+          "name": "Peach Nectar",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 35
+            },
+            {
+              "size": "8 Cups",
+              "price": 55
+            }
+          ]
+        },
+        {
+          "name": "Peach Smoothie",
+          "portions": [
+            {
+              "size": "4 Cups",
+              "price": 40
+            },
+            {
+              "size": "8 Cups",
+              "price": 65
             }
           ]
         }

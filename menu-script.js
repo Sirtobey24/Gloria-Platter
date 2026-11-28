@@ -39,6 +39,8 @@ function renderCategoryCards(containerSelector, layout = 'index') {
   if (!container) return;
 
   menuData.categories.forEach(category => {
+    if (category.items.length === 0) return;
+
     const article = document.createElement('article');
     article.className = layout === 'menu' ? 'menu-card' : 'menu-card menu-card--list';
 
@@ -49,7 +51,7 @@ function renderCategoryCards(containerSelector, layout = 'index') {
       html += `
         <div class="menu-card-head">
           <h4 class="card-title">${category.emoji} ${category.name}</h4>
-          <span class="portion-pill">${category.servingSize}</span>
+          ${category.servingSize ? `<span class="portion-pill">${category.servingSize}</span>` : ''}
         </div>
         <ul class="dish-list">
       `;
@@ -75,12 +77,18 @@ function renderCategoryCards(containerSelector, layout = 'index') {
       // Index.html layout
       html += `
         <h3>${category.emoji} ${category.name}</h3>
-        <p class="serving-size">${category.servingSize}</p>
+        ${category.servingSize ? `<p class="serving-size">${category.servingSize}</p>` : ''}
         <ul class="dish-list">
       `;
 
       category.items.forEach(item => {
-        html += `<li><span>${item.name}${renderTagIcons(item.tags)}</span><strong>`;
+        const description = item.description
+          ? `<small class="dish-desc">${item.description}</small>`
+          : '';
+        const addOns = (item.addOns || []).length
+          ? `<small class="dish-addon">${item.addOns.map(a => `+$${a.price} ${a.name.toLowerCase()}`).join(' · ')}</small>`
+          : '';
+        html += `<li><span>${item.name}${renderTagIcons(item.tags)}${description}${addOns}</span><strong>`;
         item.portions.forEach((portion, idx) => {
           if (idx > 0) html += ' · ';
           html += `<small>${portion.size}</small>$${portion.price}`;
