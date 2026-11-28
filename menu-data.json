@@ -1,4 +1,9 @@
 {
+  "dietaryTags": {
+    "nuts": { "emoji": "🥜", "label": "Contains nuts" },
+    "milk": { "emoji": "🥛", "label": "Contains milk" },
+    "vegetarian": { "emoji": "🌱", "label": "Vegetarian" }
+  },
   "categories": [
     {
       "id": "cakes",

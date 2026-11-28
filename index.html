@@ -444,6 +444,31 @@
         color: var(--ink);
       }
 
+      .diet-tag {
+        margin-left: 6px;
+        font-size: 0.85rem;
+        cursor: help;
+      }
+
+      .diet-legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 18px;
+        margin: -16px 0 22px;
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+
+      .diet-legend:empty {
+        display: none;
+      }
+
+      .diet-legend-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
       .dish-list strong {
         color: var(--forest);
         font-size: 0.78rem;
@@ -1196,6 +1221,7 @@
             home pantry.
           </p>
         </div>
+        <div class="diet-legend" aria-label="Menu key"></div>
         <div class="menu-grid"></div>
       </section>
 

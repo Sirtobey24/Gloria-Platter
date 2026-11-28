@@ -14,6 +14,24 @@ async function loadMenuData() {
   }
 }
 
+function renderTagIcons(tags = []) {
+  const defs = menuData.dietaryTags || {};
+  return tags
+    .filter(tag => defs[tag])
+    .map(tag => `<span class="diet-tag" role="img" aria-label="${defs[tag].label}" title="${defs[tag].label}">${defs[tag].emoji}</span>`)
+    .join('');
+}
+
+function renderDietLegend(containerSelector) {
+  const container = document.querySelector(`.${containerSelector}`);
+  const defs = menuData.dietaryTags;
+  if (!container || !defs) return;
+
+  container.innerHTML = Object.values(defs)
+    .map(def => `<span class="diet-legend-item"><span aria-hidden="true">${def.emoji}</span> ${def.label}</span>`)
+    .join('');
+}
+
 function renderCategoryCards(containerSelector, layout = 'index') {
   if (!menuData) return;
 
@@ -62,7 +80,7 @@ function renderCategoryCards(containerSelector, layout = 'index') {
       `;
 
       category.items.forEach(item => {
-        html += `<li><span>${item.name}</span><strong>`;
+        html += `<li><span>${item.name}${renderTagIcons(item.tags)}</span><strong>`;
         item.portions.forEach((portion, idx) => {
           if (idx > 0) html += ' · ';
           html += `<small>${portion.size}</small>$${portion.price}`;
@@ -183,6 +201,7 @@ async function initMenu(layout = 'index') {
       renderCategoryCards('alacarte-grid', 'menu');
       renderSamplers('samplers-container', 'menu');
     } else {
+      renderDietLegend('diet-legend');
       renderCategoryCards('menu-grid', 'index');
       renderSamplers('bundle-grid', 'index');
     }
