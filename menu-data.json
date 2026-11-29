@@ -353,11 +353,11 @@
           "portions": [
             {
               "size": "1dz",
-              "price": 12
+              "price": 15
             },
             {
               "size": "2dz",
-              "price": 22
+              "price": 28
             }
           ]
         },
@@ -1244,43 +1244,9 @@
       "categoryEmoji": "🍬",
       "tier": "Glo's Favorite",
       "name": "Sampler 1",
-      "price": 140,
+      "price": 270,
       "quantity": "40 pk",
-      "packaging": "Paper Bag Packaging",
-      "items": [
-        "Milk Toffee",
-        "Coconut Toffee",
-        "Potato Toffee",
-        "Pineapple Toffee",
-        "Coffee Toffee"
-      ]
-    },
-    {
-      "id": "sweet-tooth-2",
-      "category": "Sweet Tooth Sampler Sets",
-      "categoryEmoji": "🍬",
-      "tier": "Best Seller",
-      "name": "Sampler 2",
-      "price": 165,
-      "quantity": "40 bx",
-      "packaging": "White Box Packaging",
-      "items": [
-        "Milk Toffee",
-        "Coconut Toffee",
-        "Potato Toffee",
-        "Pineapple Toffee",
-        "Coffee Toffee"
-      ]
-    },
-    {
-      "id": "sweet-tooth-3",
-      "category": "Sweet Tooth Sampler Sets",
-      "categoryEmoji": "🍬",
-      "tier": "Elegant Set",
-      "name": "Sampler 3",
-      "price": 199,
-      "quantity": "40 bx",
-      "packaging": "Gift Box Packaging",
+      "packaging": "In boxes",
       "items": [
         "Milk Toffee",
         "Coconut Toffee",
@@ -1295,49 +1261,15 @@
       "categoryEmoji": "🍪",
       "tier": "Bronze Set",
       "name": "Sampler 1",
-      "price": 140,
+      "price": 270,
       "quantity": "40 pk",
-      "packaging": "Paper Bag Packaging",
+      "packaging": "In boxes",
       "items": [
         "Chocolate Chip Cookie",
         "Sugar Cookie",
         "Oatmeal Cookie",
         "Pineapple Cookie",
-        "Chocolate Cookie"
-      ]
-    },
-    {
-      "id": "cookie-2",
-      "category": "Cookie Monster Sampler Sets",
-      "categoryEmoji": "🍪",
-      "tier": "Silver Set",
-      "name": "Sampler 2",
-      "price": 165,
-      "quantity": "40 bx",
-      "packaging": "White Box Packaging",
-      "items": [
-        "Chocolate Chip Cookie",
-        "Sugar Cookie",
-        "Oatmeal Cookie",
-        "Pineapple Cookie",
-        "Chocolate Cookie"
-      ]
-    },
-    {
-      "id": "cookie-3",
-      "category": "Cookie Monster Sampler Sets",
-      "categoryEmoji": "🍪",
-      "tier": "Gold Set",
-      "name": "Sampler 3",
-      "price": 180,
-      "quantity": "40 bx",
-      "packaging": "Gift Box Packaging",
-      "items": [
-        "Chocolate Chip Cookie",
-        "Sugar Cookie",
-        "Oatmeal Cookie",
-        "Pineapple Cookie",
-        "Chocolate Cookie"
+        "Peanut Butter Cookie"
       ]
     }
   ]

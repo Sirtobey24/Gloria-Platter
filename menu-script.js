@@ -90,8 +90,8 @@ function renderCategoryCards(containerSelector, layout = 'index') {
           : '';
         html += `<li><span>${item.name}${renderTagIcons(item.tags)}${description}${addOns}</span><strong>`;
         item.portions.forEach((portion, idx) => {
-          if (idx > 0) html += ' · ';
-          html += `<small>${portion.size}</small>$${portion.price}`;
+          if (idx > 0) html += '<span class="portion-sep"> · </span>';
+          html += `<span class="portion"><small>${portion.size}</small>$${portion.price}</span>`;
         });
         html += `</strong></li>`;
       });
@@ -211,7 +211,27 @@ async function initMenu(layout = 'index') {
     } else {
       renderDietLegend('diet-legend');
       renderCategoryCards('menu-grid', 'index');
-      renderSamplers('bundle-grid', 'index');
+      renderSamplerCard('menu-grid');
     }
   }
+}
+
+// Shows each active sampler as its own card at the end of the menu grid.
+function renderSamplerCard(containerSelector) {
+  const container = document.querySelector(`.${containerSelector}`);
+  if (!container) return;
+
+  menuData.samplers.forEach(sampler => {
+    const name = sampler.category.replace(' Sampler Sets', '').replace(' Sets', '');
+    const contents = sampler.items.map(item => `<li><span>${item}</span></li>`).join('');
+
+    const article = document.createElement('article');
+    article.className = 'menu-card menu-card--list';
+    article.innerHTML = `
+      <h3>${sampler.categoryEmoji} ${name} Sampler</h3>
+      <p class="serving-size">${sampler.quantity} · ${sampler.packaging}</p>
+      <ul class="dish-list">${contents}</ul>
+      <p class="sampler-price">$${sampler.price} <small>/ ${sampler.quantity}</small></p>`;
+    container.appendChild(article);
+  });
 }

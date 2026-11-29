@@ -9,8 +9,8 @@
     />
     <meta name="robots" content="noindex, nofollow" />
     <title>Glo's Sweet Shop</title>
-    <link rel="icon" type="image/png" href="images/NewLogo.png" />
-    <link rel="apple-touch-icon" href="images/NewLogo.png" />
+    <link rel="icon" type="image/png" href="images/web/NewLogo.png" />
+    <link rel="apple-touch-icon" href="images/web/NewLogo.png" />
     <style>
       @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap");
 
@@ -62,6 +62,7 @@
       }
 
       header {
+        position: relative;
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -117,6 +118,31 @@
         gap: 25px;
         font-size: 0.88rem;
         font-weight: 700;
+      }
+
+      .nav-toggle {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+        padding: 0 11px;
+        background: transparent;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      .nav-toggle-bar {
+        display: block;
+        height: 2px;
+        background: var(--ink);
+        border-radius: 2px;
+        transition:
+          transform 0.2s ease,
+          opacity 0.2s ease;
       }
 
       .button {
@@ -268,7 +294,7 @@
             rgba(38, 66, 57, 0.13),
             rgba(38, 66, 57, 0.04)
           ),
-          url("images/4sweets.jpg") center/cover;
+          url("images/web/4sweets.jpg") center/cover;
       }
 
       .how {
@@ -439,9 +465,24 @@
         gap: 12px;
       }
 
-      .dish-list li span {
+      .dish-list li > span {
         font-weight: 500;
         color: var(--ink);
+      }
+
+      .menu-card .sampler-price {
+        margin: auto 0 0;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+        color: var(--orange);
+        font-weight: 700;
+        font-size: 1.2rem;
+      }
+
+      .sampler-price small {
+        color: var(--muted);
+        font-size: 0.8rem;
+        font-weight: 500;
       }
 
       .dish-desc,
@@ -1026,7 +1067,7 @@
           margin: 0 auto;
         }
 
-        .menu-card:last-child {
+        .menu-card:last-child:nth-child(odd) {
           grid-column: auto;
         }
 
@@ -1047,8 +1088,52 @@
           width: calc(100% - 32px);
         }
 
-        nav a:not(.button) {
+        /* Hamburger menu */
+        .nav-toggle {
+          display: inline-flex;
+        }
+
+        .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(1) {
+          transform: translateY(7px) rotate(45deg);
+        }
+
+        .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(2) {
+          opacity: 0;
+        }
+
+        .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(3) {
+          transform: translateY(-7px) rotate(-45deg);
+        }
+
+        nav {
           display: none;
+          position: absolute;
+          top: calc(100% - 6px);
+          left: 0;
+          right: 0;
+          z-index: 50;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 0;
+          padding: 8px;
+          background: var(--paper);
+          border: 1px solid var(--line);
+          border-radius: 10px;
+          box-shadow: 0 14px 30px rgba(38, 66, 57, 0.14);
+          font-size: 1rem;
+        }
+
+        nav.is-open {
+          display: flex;
+        }
+
+        nav a:not(.button) {
+          padding: 13px 10px;
+          border-bottom: 1px solid var(--line);
+        }
+
+        nav .button {
+          margin-top: 10px;
         }
 
         .brand-text {
@@ -1090,6 +1175,20 @@
         .steps {
           grid-template-columns: 1fr;
           gap: 12px;
+        }
+
+        /* Stack each size on its own line so the price box hugs the text */
+        .dish-list strong {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-end;
+          gap: 2px;
+          flex-shrink: 0;
+          line-height: 1.4;
+        }
+
+        .dish-list .portion-sep {
+          display: none;
         }
 
         .section-top {
@@ -1153,7 +1252,7 @@
         <a class="brand" href="#top">
           <div class="logo-wrapper">
             <img
-              src="images/NewLogo.png"
+              src="images/web/NewLogo.png"
               alt="Glo's Sweet Shop Logo"
               class="logo"
             />
@@ -1163,9 +1262,19 @@
             <span>Baked sweet. Sealed fresh. Joy in every bite.</span>
           </div>
         </a>
-        <nav>
-          <a href="#menu">Menu</a><a href="#bundles">Gift Boxes</a
-          ><a href="#gallery">Gallery</a
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <nav id="site-nav">
+          <a href="#menu">Menu</a><a href="#gallery">Gallery</a
           ><a class="button" href="#order">Start an order</a>
         </nav>
       </header>
@@ -1186,7 +1295,7 @@
         <div class="hero-media-wrap">
           <div class="hero-card">
             <img
-              src="images/4sweets.jpg"
+              src="images/web/4sweets.jpg"
               alt="Spread of handcrafted Sri Lankan sweets, cakes, and treats from Glo's Sweet Shop"
               class="hero-img"
             />
@@ -1243,20 +1352,6 @@
         <div class="menu-grid"></div>
       </section>
 
-      <section class="wrap packages-section" id="bundles">
-        <div class="section-top">
-          <div>
-            <span class="eyebrow">Curated Sets &amp; Gift Packaging</span>
-            <h2>Treat Boxes &amp; Samplers</h2>
-          </div>
-          <p>
-            Thoughtfully assembled gift boxes perfect for sharing, celebrations,
-            or enjoying mouth watery treats.
-          </p>
-        </div>
-        <div class="bundle-grid"></div>
-      </section>
-
       <section class="wrap" id="gallery">
         <div class="section-top">
           <div>
@@ -1267,19 +1362,19 @@
         </div>
         <div class="gallery">
           <div class="gallery-item">
-            <img src="images/LoveCake.JPG" alt="Love Cake" />
+            <img src="images/web/LoveCake.jpg" alt="Love Cake" loading="lazy" />
             <div class="gallery-caption">Love Cake</div>
           </div>
           <div class="gallery-item">
-            <img src="images/Fruit&NutCake.JPG" alt="Fruit & Nut Cake" />
+            <img src="images/web/FruitNutCake.jpg" alt="Fruit & Nut Cake" loading="lazy" />
             <div class="gallery-caption">Fruit &amp; Nut Cake</div>
           </div>
           <div class="gallery-item">
-            <img src="images/Rulang_Toffee.JPG" alt="Rulang Toffee" />
+            <img src="images/web/RulangToffee.jpg" alt="Rulang Toffee" loading="lazy" />
             <div class="gallery-caption">Rulang Toffee</div>
           </div>
           <div class="gallery-item">
-            <img src="images/CoconutToffee.jpg" alt="Coconut Toffee" />
+            <img src="images/web/CoconutToffee.jpg" alt="Coconut Toffee" loading="lazy" />
             <div class="gallery-caption">Coconut Toffee</div>
           </div>
         </div>
@@ -1355,6 +1450,29 @@
     <script src="menu-script.js"></script>
     <script>
       document.addEventListener("DOMContentLoaded", () => initMenu("index"));
+
+      // Mobile hamburger menu
+      const navToggle = document.querySelector(".nav-toggle");
+      const siteNav = document.getElementById("site-nav");
+
+      function setNavOpen(open) {
+        navToggle.setAttribute("aria-expanded", String(open));
+        navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        siteNav.classList.toggle("is-open", open);
+      }
+
+      navToggle.addEventListener("click", () =>
+        setNavOpen(navToggle.getAttribute("aria-expanded") !== "true")
+      );
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) setNavOpen(false);
+      });
+      document.addEventListener("click", (event) => {
+        if (!event.target.closest("header")) setNavOpen(false);
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") setNavOpen(false);
+      });
     </script>
   </body>
 </html>
