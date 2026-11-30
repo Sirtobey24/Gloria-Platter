@@ -8,6 +8,10 @@
       "emoji": "🥛",
       "label": "Contains milk"
     },
+    "eggs": {
+      "emoji": "🥚",
+      "label": "Contains eggs"
+    },
     "vegetarian": {
       "emoji": "🌱",
       "label": "Vegetarian"
@@ -30,6 +34,9 @@
       "items": [
         {
           "name": "Sri Lankan Love Cake",
+          "tags": [
+            "nuts"
+          ],
           "portions": [
             {
               "size": "200g",
@@ -43,6 +50,9 @@
         },
         {
           "name": "Christmas Cake (Fruit & Nut)",
+          "tags": [
+            "nuts"
+          ],
           "portions": [
             {
               "size": "200g",
@@ -56,6 +66,9 @@
         },
         {
           "name": "Date Cake",
+          "tags": [
+            "nuts"
+          ],
           "portions": [
             {
               "size": "200g",
@@ -82,6 +95,9 @@
         },
         {
           "name": "Banana Nut Bread",
+          "tags": [
+            "nuts"
+          ],
           "portions": [
             {
               "size": "200g",
@@ -94,15 +110,18 @@
           ]
         },
         {
-          "name": "Coconut Cake",
+          "name": "Sri Lankan Coconut Cake",
+          "tags": [
+            "nuts"
+          ],
           "portions": [
             {
               "size": "200g",
-              "price": 25
+              "price": 30
             },
             {
               "size": "500g",
-              "price": 55
+              "price": 60
             }
           ]
         },
@@ -157,6 +176,9 @@
       "items": [
         {
           "name": "Milk Toffee Fudge",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "20pc",
@@ -174,6 +196,9 @@
         },
         {
           "name": "Coconut Fudge",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "20pc",
@@ -191,6 +216,9 @@
         },
         {
           "name": "Potato Fudge",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "20pc",
@@ -208,6 +236,9 @@
         },
         {
           "name": "Pineapple Fudge",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "20pc",
@@ -225,6 +256,9 @@
         },
         {
           "name": "Coffee Toffee",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "20pc",
@@ -259,6 +293,9 @@
       "items": [
         {
           "name": "Chocolate Chip",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1dz",
@@ -272,6 +309,9 @@
         },
         {
           "name": "Sugar Cookies",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1dz",
@@ -285,6 +325,9 @@
         },
         {
           "name": "Coconut Cookies",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1dz",
@@ -311,6 +354,9 @@
         },
         {
           "name": "Macademia Cookies",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1dz",
@@ -324,6 +370,9 @@
         },
         {
           "name": "Pineapple Cookies",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1dz",
@@ -337,6 +386,9 @@
         },
         {
           "name": "Snickerdoodle",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1dz",
@@ -350,6 +402,9 @@
         },
         {
           "name": "Peanut Butter",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1dz",
@@ -363,6 +418,9 @@
         },
         {
           "name": "Jam-Filled Cookies",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1dz",
@@ -384,6 +442,9 @@
       "items": [
         {
           "name": "Deep Fried Potato & Carrot Rolls (Chinese Rolls)",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "10 count",
@@ -423,6 +484,9 @@
         },
         {
           "name": "Deep Fried Potato & Carrot Balls (Cutlets)",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "10 count",
@@ -483,6 +547,9 @@
       "items": [
         {
           "name": "Deep Fried Potatoes & Peas Samosas",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "10 count",
@@ -522,6 +589,9 @@
         },
         {
           "name": "Dahl Vade",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "10 count",
@@ -535,6 +605,9 @@
         },
         {
           "name": "Masala Vade (Ulundu)",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "10 count",
@@ -548,6 +621,9 @@
         },
         {
           "name": "Pakora",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "10 count",
@@ -569,6 +645,9 @@
       "items": [
         {
           "name": "Veg Stuffed & Fried Banana Peppers",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "10 count",
@@ -595,6 +674,9 @@
         },
         {
           "name": "Breakfast Burrito (Taters, Egg, Cheese)",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "10 count",
@@ -615,7 +697,7 @@
       "servingSize": "1/2 tray · Meal Set ",
       "items": [
         {
-          "name": "Sri Lankan Chicken Curry",
+          "name": "Sri Lankan Chicken Curry 🇱🇰",
           "portions": [
             {
               "size": "½ tray",
@@ -624,9 +706,9 @@
           ]
         },
         {
-          "name": "Nasi Goreng with Eggs",
+          "name": "Nasi Goreng with Eggs 🇮🇩",
           "tags": [
-            "vegetarian"
+            "eggs"
           ],
           "portions": [
             {
@@ -642,9 +724,9 @@
           ]
         },
         {
-          "name": "Parata Kottu",
+          "name": "Parata Kottu 🇱🇰",
           "tags": [
-            "vegetarian"
+            "eggs"
           ],
           "portions": [
             {
@@ -664,7 +746,10 @@
           ]
         },
         {
-          "name": "Thosai Meal",
+          "name": "Thosai Meal 🇱🇰 🇮🇳",
+          "tags": [
+            "vegetarian"
+          ],
           "description": "8 masala thosai, 12 plain thosai, coconut sambal & vegetable sambar",
           "portions": [
             {
@@ -674,7 +759,7 @@
           ]
         },
         {
-          "name": "Deviled Beef",
+          "name": "Deviled Beef 🇱🇰",
           "portions": [
             {
               "size": "1/2 tray",
@@ -683,7 +768,7 @@
           ]
         },
         {
-          "name": "Deviled Chicken",
+          "name": "Deviled Chicken 🇱🇰",
           "portions": [
             {
               "size": "1/2 tray",
@@ -692,7 +777,10 @@
           ]
         },
         {
-          "name": "Garlic Chili Green Beans",
+          "name": "Garlic Chili Green Beans 🇨🇳",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "1/2 tray",
@@ -706,6 +794,7 @@
       "id": "wraps-plates",
       "emoji": "🌯",
       "name": "Wraps & Plates",
+      "servingSize": " 4 wraps · 8 wraps · 1 count · 2 count",
       "items": [
         {
           "name": "Chickpea Melt Wrap",
@@ -715,8 +804,12 @@
           "description": "Sealed in a Crimpit",
           "portions": [
             {
-              "size": "2 wraps",
-              "price": 18
+              "size": "4 wraps",
+              "price": 36
+            },
+            {
+              "size": "8 wraps",
+              "price": 72
             }
           ]
         },
@@ -724,27 +817,41 @@
           "name": "BBQ Chicken Melt Wrap",
           "portions": [
             {
-              "size": "2 wraps",
-              "price": 20
+              "size": "4 wraps",
+              "price": 40
+            },
+            {
+              "size": "8 wraps",
+              "price": 80
             }
           ]
         },
         {
           "name": "Egg, Ham & Cheese Melt Wrap",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
-              "size": "2 wraps",
-              "price": 20
+              "size": "4 wraps",
+              "price": 40
+            },
+            {
+              "size": "8 wraps",
+              "price": 80
             }
           ]
         },
         {
           "name": "Burrito Grande",
+          "tags": [
+            "eggs"
+          ],
           "description": "Egg, taters, mozzarella & beef",
           "portions": [
             {
-              "size": "6 count",
-              "price": 72
+              "size": "8 wraps",
+              "price": 80
             }
           ]
         },
@@ -753,8 +860,12 @@
           "description": "Cream cheese & spring onion, breaded and baked",
           "portions": [
             {
-              "size": "2 pieces",
-              "price": 50
+              "size": "1 count",
+              "price": 35
+            },
+            {
+              "size": "2 count",
+              "price": 70
             }
           ]
         }
@@ -768,6 +879,9 @@
       "items": [
         {
           "name": "Marshmallow Pineapple Pudding",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1/2 tray",
@@ -776,7 +890,10 @@
           ]
         },
         {
-          "name": "Walappan",
+          "name": "Watalappan",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1/2 tray",
@@ -786,6 +903,9 @@
         },
         {
           "name": "Caramel Pudding",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1/2 tray",
@@ -795,6 +915,9 @@
         },
         {
           "name": "Chocolate Eclair Cake / Buscuit Pudding",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1/2 tray",
@@ -803,16 +926,19 @@
           ]
         },
         {
-          "name": "Knickerbocker Glory",
+          "name": "Knickerbocker Glory (Tropical Fruit Salad) w/Vanilla Ice Cream & Jello",
           "portions": [
             {
               "size": "1/2 tray",
-              "price": 55
+              "price": 60
             }
           ]
         },
         {
           "name": "Bread Pudding w/Pineapple",
+          "tags": [
+            "eggs"
+          ],
           "portions": [
             {
               "size": "1/2 tray",
@@ -822,6 +948,9 @@
         },
         {
           "name": "Southern Walnut & Pineapple Salad Dessert",
+          "tags": [
+            "nuts"
+          ],
           "portions": [
             {
               "size": "1/2 tray",
@@ -847,7 +976,11 @@
       "servingSize": "4 Cups · 8 Cups",
       "items": [
         {
-          "name": "Sri Lankan Iced Coffee ❄️🥛",
+          "name": "Sri Lankan Iced Coffee",
+          "tags": [
+            "milk",
+            "cold"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -860,7 +993,11 @@
           ]
         },
         {
-          "name": "Iced Tea ❄️🥛",
+          "name": "Iced Tea",
+          "tags": [
+            "milk",
+            "cold"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -873,7 +1010,11 @@
           ]
         },
         {
-          "name": "Masala Tea ♨️🥛",
+          "name": "Masala Tea",
+          "tags": [
+            "milk",
+            "hot"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -886,7 +1027,11 @@
           ]
         },
         {
-          "name": "French Vanilla Coffee ♨️🥛",
+          "name": "French Vanilla Coffee",
+          "tags": [
+            "milk",
+            "hot"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -908,6 +1053,9 @@
       "items": [
         {
           "name": "Mango Lassi Milkshake",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -921,6 +1069,9 @@
         },
         {
           "name": "Avocado Milkshake",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -934,6 +1085,9 @@
         },
         {
           "name": "Chocolate Milkshake",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -947,6 +1101,9 @@
         },
         {
           "name": "Banana Milkshake",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -960,6 +1117,9 @@
         },
         {
           "name": "Oreo Milkshake",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -973,6 +1133,9 @@
         },
         {
           "name": "Strawberry Frappuccino",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -986,6 +1149,9 @@
         },
         {
           "name": "Chocolate Horchata",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -999,6 +1165,9 @@
         },
         {
           "name": "Falooda w/ Vanilla Ice Cream",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -1163,6 +1332,9 @@
         },
         {
           "name": "Peach Smoothie",
+          "tags": [
+            "milk"
+          ],
           "portions": [
             {
               "size": "4 Cups",
@@ -1184,6 +1356,9 @@
       "items": [
         {
           "name": "Chili Oil Paste",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "5 oz",
@@ -1197,6 +1372,9 @@
         },
         {
           "name": "Mint Sambal/Chutney",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "5 oz",
@@ -1210,6 +1388,9 @@
         },
         {
           "name": "Salsa",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "5 oz",
@@ -1223,6 +1404,9 @@
         },
         {
           "name": "Coconut (Pol) Sambal",
+          "tags": [
+            "vegetarian"
+          ],
           "portions": [
             {
               "size": "5 oz",
@@ -1244,6 +1428,9 @@
       "categoryEmoji": "🍬",
       "tier": "Glo's Favorite",
       "name": "Sampler 1",
+      "tags": [
+        "milk"
+      ],
       "price": 270,
       "quantity": "40 pk",
       "packaging": "In boxes",
@@ -1261,6 +1448,9 @@
       "categoryEmoji": "🍪",
       "tier": "Bronze Set",
       "name": "Sampler 1",
+      "tags": [
+        "eggs"
+      ],
       "price": 270,
       "quantity": "40 pk",
       "packaging": "In boxes",

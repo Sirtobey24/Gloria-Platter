@@ -223,7 +223,9 @@ function renderSamplerCard(containerSelector) {
 
   menuData.samplers.forEach(sampler => {
     const name = sampler.category.replace(' Sampler Sets', '').replace(' Sets', '');
-    const contents = sampler.items.map(item => `<li><span>${item}</span></li>`).join('');
+    // The sampler's tags apply to every item in the box, so show them on each row
+    const tagIcons = renderTagIcons(sampler.tags);
+    const contents = sampler.items.map(item => `<li><span>${item}${tagIcons}</span></li>`).join('');
 
     const article = document.createElement('article');
     article.className = 'menu-card menu-card--list';
